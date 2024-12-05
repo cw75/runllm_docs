@@ -1,5 +1,5 @@
 ---
-sidebar-position: 4
+sidebar_position: 5
 ---
 
 # Adaptive Chat
