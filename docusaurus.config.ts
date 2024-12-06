@@ -48,6 +48,9 @@ const config: Config = {
   ],
 
   themeConfig: {
+    colorMode: {
+      disableSwitch: true,
+    },
     navbar: {
       title: 'RunLLM',
       logo: {
@@ -59,55 +62,60 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Documentation',
         },
-        {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: 'https://github.com/facebook/docusaurus',
-          label: 'GitHub',
+          href: 'https://runllm.com',
+          label: 'Home',
           position: 'right',
         },
+        {
+          href: "https://runllm.com/early-access",
+          label: "Early Access",
+          position: 'right',
+        },
+        {
+          href: "https://app.runllm.com",
+          label: "Log In",
+          position: 'right',
+          className: 'button button--secondary'
+        }
       ],
     },
     footer: {
       style: 'light',
       links: [
         {
-          title: 'Docs',
+          title: 'Social Media',
           items: [
             {
-              label: 'Tutorial',
-              to: '/docs/intro',
-            },
-          ],
-        },
-        {
-          title: 'Community',
-          items: [
-            {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+              label: 'X (Twitter)',
+              href: 'https://x.com/runllm',
             },
             {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
+              label: 'LinkedIn',
+              href: 'https://www.linkedin.com/company/runllm',
             },
             {
-              label: 'X',
-              href: 'https://x.com/docusaurus',
-            },
+              label: 'YouTube',
+              href: "https://www.youtube.com/@RunLLM"
+            }
           ],
         },
         {
           title: 'More',
           items: [
             {
-              label: 'Blog',
-              to: '/blog',
+              label: 'Home',
+              to: 'https://runllm.com',
             },
             {
-              label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              label: "Case Studies (coming soon!)",
+              to: "#"
+            },
+            {
+              label: 'Blog',
+              to: 'https://runllm.com/blog',
             },
           ],
         },
