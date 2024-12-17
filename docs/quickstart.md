@@ -18,7 +18,7 @@ First you'll need to tell RunLLM the name of your product and give it a sentence
 
 ### Step 2: Data sources
 
-Once you've created your assistant, you'll need to add data to it. You'll see a list of all the data source types that RunLLM supports, but you'll most likely add your documentation site first. Click on the web icon, name your data sources, and enter the link to your documentation (e.g., docs.runllm.com). By default, you shouldn't need to change any other configurations, but for more detail, see the [web crawler documentation](/data-sources/web).
+Once you've created your assistant, you'll need to add data to it. You'll see a list of all the data source types that RunLLM supports, but you'll most likely add your documentation site first. Click on the web icon, name your data sources, and enter the link to your documentation (e.g., docs.runllm.com). By default, you shouldn't need to change any other configurations, but for more detail, see the [web crawler documentation](/data-sources#web-crawler).
 
 ### Step 3: Data ingestion
 

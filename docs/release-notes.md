@@ -1,0 +1,201 @@
+---
+sidebar_position: 11
+---
+
+# Release Notes
+
+## 12-16-2024
+
+### Improvements
+
+- Fixed follow-up behavior and content in instant learning.
+- Improved quality for knowledge-graph enabled data sources.
+
+## 12-6-2024
+
+### Improvements
+
+- Improve the quality of topic modeling
+
+## 12-5-2024
+
+### Improvements
+
+- Adds support for web search followups on Discord chat answers
+- Adds an additional confirmation step when running instant learning on Slack through mentions. From now on, instant learning messages like “@RunLLM, actually, the right answer is...” will cause the bot to first respond with a confirmation message, where a user must click ✅ before we proceed with instant learning.
+- Switches our default web documentation ingestion to use our new Knowledge Graph framework, which will improve the quality of answers.
+
+## 11-26-2024
+
+### Improvements
+
+- Added the ability to configure the followup check-in message after the bot provides a chat answer in Slack.
+
+## 11-25-2024
+
+### Improvements
+
+- Added support for customizing ‘Ask AI’ and ‘Join Our Community’ texts in chat widget.
+
+## 11-21-2024
+
+### Improvements
+
+- Supports recomputing knowledge graph during recurrent ingestions
+- Fix bug where Discord follow-up messages aren’t being sent
+
+## 11-18-2024
+
+### Improvements
+
+- Fixing UI bugs that caused the activity graph to be rendered improperly and the font-size in the Chat window to be incorrect
+
+## 11-11-2024
+
+### New Features
+
+- Enables ability to check for document inconsistencies when we allow for instant learning
+- The ability to do instant learning by tagging the bot instead of just using a feedback emoji
+
+### Improvements
+
+- Fixed a bug where GetGuru ingestion doesn’t pull all the cards
+
+## 11-6-2024
+
+### New Features
+
+- Adds ability to disable (and re-enable) RunLLM for a Slack channel
+
+## 11-5-2024
+
+### New Features
+
+- Adds per user usage limits in the Search Widget
+
+### Improvements
+
+- Fixed a bug where GetGuru ingestion can fail if certain values aren’t present in tickets
+
+## 11-1-2024
+
+### New Features
+
+- Adds internal support for easily creating public assistants out of an existing assistant with both public and private documentation
+
+## 10-28-2024
+
+### New Features
+
+- Adds support for numerical citations. For example, “my response [1], another response [2]” where the ‘Source’ section also list citations numerically.
+- Added support for using latest GPT4-O1 model
+
+### Improvements
+
+- Fixed a bug where clicking on a cluster under Topic tab won't trigger filter
+- Fixed a bug to include correct chat response content for cross posted message
+
+## 10-25-2024
+
+### New Features
+
+- Adds support for filtering down the data sources used in a response based on the user’s query. For example, “Looking at only webpage sources, can you...”.
+- Adds the ability for an auto-reply Slack bot to have flexible “operating hours”. For example, customers can now request for such a bot to stay quiet during daytime hours.
+
+## 10-22-2024
+
+### New Features
+
+- Supports YouTube data sources
+
+## 10-18-2024
+
+### New Features
+
+- Autodocs Admin UI now supports surfacing documentation suggestions
+- Supports slack-channel follow up with tips on adding new data sources and uploading stack trace for screenshots.
+
+## 10-15-2024
+
+### **Improvements**
+
+- Redesigned data source registration form for Slack and Discord.
+
+### New Feature
+
+- Sends message for Document Inconsistencies
+- On downvote, user will be notified about Instant Learning
+
+## 10-09-2024
+
+### New Feature
+
+- Introducing Automated Documentation PR Generation! Please view the video demos here:
+    - https://www.loom.com/share/8ba17ee65b22408c9fd3c4ac35124cfa
+    - https://www.loom.com/share/eb85a05082384a28a1605e064d9421d1
+
+## 10-02-2024
+
+### New Feature
+
+- Support ingesting Guru cards.
+
+### Improvements
+
+- Improved security for GitHub data sources.
+- Allows users to add context when selecting “keep both” during documentation inconsistency resolution.
+
+## 09-28-2024
+
+### New Feature
+
+- Support ingesting GitHub discussions.
+
+## 09-24-2024
+
+### Improvements
+
+- Redesigned data source registration form for websites.
+
+## 09-19-2024
+
+### Bug Fixes
+
+- Fixed a bug where the “Ask a Person” button was not shown.
+
+## 09-18-2024
+
+### Improvements
+
+- Skip Slack thread ingestion where RunLLM is involved.
+
+### Bug Fixes
+
+- Fixed a bug where large inputs cause pipeline inference to fail.
+
+## 09-17-2024
+
+### Bug Fixes
+
+- **Chat API Endpoint:** Fixed a bug where we were assuming the correctness of session_ids on incoming chat requests. This caused certain malformed chat requests to be tracked incorrectly in our system.
+
+## 09-16-2024
+
+### Bug Fixes
+
+- **Chat Categories:** Fixed the labelling of certain chats from Irrelevant to Unanswered, and vice versa
+
+## 09-12-2024
+
+### Improvements
+
+- **Web Data Sources**: Introduced an asynchronous crawler for web data sources, significantly enhancing the speed and reliability of data collection.
+- **Model Performance**:
+    - Upgraded to the GPT-4o mini model for fine-tuning, improving efficiency and responsiveness.
+    - Updated session name summarization to utilize the GPT-4o mini model for better accuracy.
+
+### Bug Fixes
+
+- **Chat Widget**: Improved text input focus handling in the chat widget’s initial state.
+- **Voting System**: Fixed issues with the upvote and downvote functionality in the chat widget.
+- **Data Display**: Removed the display of average ingestion counts for web and GitHub sources to prevent confusion.

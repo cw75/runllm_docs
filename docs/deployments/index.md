@@ -8,8 +8,8 @@ Once you've created an assistant with RunLLM, you can integrate it with a variet
 
 * [Slack](/deployments/slack)
 * [Discord](/deployments/discord)
-* [Website](deployments/web)
-* [Zendesk](deployments/zendesk)
+* [Website](/deployments/web)
+* [Zendesk](/deployments/zendesk)
 
 :::info[We're working on adding more]
 
