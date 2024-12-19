@@ -4,6 +4,18 @@ sidebar_position: 11
 
 # Release Notes
 
+## 12-18-2024
+
+### Improvements
+
+- Fixed a bug where the chat widget modal crashes in certain browsers.
+- Improved admin UI's theming consistency.
+- When resolving documentation inconsistencies, the admin UI now provides more context when selecting both data sources in a conflict (#1866)
+
+### New Features
+
+- Allows slack users to pass unanswered questions to a real human.
+
 ## 12-16-2024
 
 ### Improvements
