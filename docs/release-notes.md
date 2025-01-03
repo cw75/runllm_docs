@@ -4,6 +4,20 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-3-2025
+
+### Improvements
+
+- Our assistants should now always answer in the language of the question.
+- Fixed incorrectly displayed text on the web surface data integration card
+- Web data integrations now update monthly by default
+- Fixed improperly labelled portions of the donut chart on the assistant details page
+
+### New Features
+
+- Implemented support handoff feature where Discord and Slack threads can be copied into an internal support team Slack channel, and any answers from there are propagated back to the original user thread.
+
+
 ## 12-18-2024
 
 ### Improvements
