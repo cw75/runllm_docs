@@ -9,7 +9,11 @@ sidebar_position: 11
 ### Improvements
 
 - Fixed a bug with data source ingestion
+- Fixed issue where answers to irrelevant questions would sometimes be in Spanish.
 
+### New Features
+
+- Chat widget sessions are now persisted even after clicking out of the modal.
 
 ## 1-3-2025
 
