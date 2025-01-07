@@ -4,6 +4,13 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-7-2025
+
+### Improvements
+
+- Fixed a bug with data source ingestion
+
+
 ## 1-3-2025
 
 ### Improvements
