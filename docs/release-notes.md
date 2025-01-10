@@ -4,6 +4,16 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-10-2025
+
+### Improvements
+
+- Adds ability to scroll while chat is streaming on admin console
+
+### New Features
+
+- Enables follow-up workflow like sandbox code execution on the admin console
+
 ## 1-7-2025
 
 ### Improvements
