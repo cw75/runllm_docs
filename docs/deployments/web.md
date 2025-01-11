@@ -136,9 +136,16 @@ You can customize many aspects of the appearance and behavior of the RunLLM Widg
 - `runllm-name`: Sets the name of the assistant. i.e., Chat with "RunLLM Assistant"
 - `runllm-keyboard-shortcut`: Sets the keyboard shortcut for activating the widget. Default: None
 - `runllm-preset`: Configures the widget to use preset styling configuration. Currently supported presets are `mkdocs` and `docusaurus`. Please use the one corresponding to your documentation site.
+- `runllm-theme-color`: A hex color code for your brand color; the widget will automatically use this as the main color.
+- `runllm-brand-logo`: A URL pointing to your product logo. 
+- `runllm-support-email`: If specified, RunLLM will gives users the option to continue a conversation with your support team by starting an email thread. The current conversation's context will be included.
 - `runllm-floating-button-text`: When set, replaces the 'Ask AI' text in the floating button with your own customized value.
 - `runllm-join-community-text`: When set, replaces the 'Join our Community' text in the modal button with your own customized value.
-- `runllm-slack-community-url`: URL used for users to join your Slack community. If a URL is provided, a banner will be shown allowing users to click and join your community. If no URL is provided, there will be no banner shown.
+- `runllm-community-url`: URL used for users to join your community. If a URL is provided, a banner will be shown allowing users to click and join your community. If no URL is provided, there will be no banner shown.
+- `runllm-community-type`: The platform on which you community is hosted &mdash; supported values are `slack`, `discord`, and `discourse`.
+- `runllm-per-user-usage-limit`: The number of questions that should be allowed from a particular user on the chat widget.
+- `runllm-usage-limit-effective-days`: The time period after which the usage limit resets.
+- `runllm-usage-limit-message`: The message to be displayed when the usage limit is exceeded. 
 - `runllm-assistant-routing-config`: Advanced routing config to control widget behavior within your site. The config should be a serialized dict of string to integer mapping, where the keys are URL prefixes, and values are assistant IDs. When the page URL matches a prefix in the dictionary, it will be routed to the specified assistant ID. Otherwise, we will fall back to `runllm-assistant-id`. We also support hiding the widget by using `""` for the assistant ID. Please refer to the following two examples:
     - In the first example, we hide the widget for all URLs under `mysite/marketing`
         ```html
