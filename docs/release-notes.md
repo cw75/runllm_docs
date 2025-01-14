@@ -4,6 +4,13 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-13-2025
+
+### New Features
+
+- Support for Organizations on Admin Console
+
+
 ## 1-10-2025
 
 ### Improvements
