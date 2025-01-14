@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.6.3">
 <title data-rh="true">Web Widget | RunLLM Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://docs.runllm.com/deployments/web"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Web Widget | RunLLM Documentation"><meta data-rh="true" name="description" content="RunLLM offers a chat widget that you can deploy out of the box on any website or documentation site. There are two modes of deployment:"><meta data-rh="true" property="og:description" content="RunLLM offers a chat widget that you can deploy out of the box on any website or documentation site. There are two modes of deployment:"><link data-rh="true" rel="icon" href="/img/runllm.png"><link data-rh="true" rel="canonical" href="https://docs.runllm.com/deployments/web"><link data-rh="true" rel="alternate" href="https://docs.runllm.com/deployments/web" hreflang="en"><link data-rh="true" rel="alternate" href="https://docs.runllm.com/deployments/web" hreflang="x-default"><link rel="stylesheet" href="/assets/css/styles.59446a36.css">
-<script src="/assets/js/runtime~main.cf32188f.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.fe648efb.js" defer="defer"></script>
 <script src="/assets/js/main.69a9f64c.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -69,9 +69,16 @@
 <li><code>runllm-name</code>: Sets the name of the assistant. i.e., Chat with &quot;RunLLM Assistant&quot;</li>
 <li><code>runllm-keyboard-shortcut</code>: Sets the keyboard shortcut for activating the widget. Default: None</li>
 <li><code>runllm-preset</code>: Configures the widget to use preset styling configuration. Currently supported presets are <code>mkdocs</code> and <code>docusaurus</code>. Please use the one corresponding to your documentation site.</li>
+<li><code>runllm-theme-color</code>: A hex color code for your brand color; the widget will automatically use this as the main color.</li>
+<li><code>runllm-brand-logo</code>: A URL pointing to your product logo.</li>
+<li><code>runllm-support-email</code>: If specified, RunLLM will gives users the option to continue a conversation with your support team by starting an email thread. The current conversation&#x27;s context will be included.</li>
 <li><code>runllm-floating-button-text</code>: When set, replaces the &#x27;Ask AI&#x27; text in the floating button with your own customized value.</li>
 <li><code>runllm-join-community-text</code>: When set, replaces the &#x27;Join our Community&#x27; text in the modal button with your own customized value.</li>
-<li><code>runllm-slack-community-url</code>: URL used for users to join your Slack community. If a URL is provided, a banner will be shown allowing users to click and join your community. If no URL is provided, there will be no banner shown.</li>
+<li><code>runllm-community-url</code>: URL used for users to join your community. If a URL is provided, a banner will be shown allowing users to click and join your community. If no URL is provided, there will be no banner shown.</li>
+<li><code>runllm-community-type</code>: The platform on which you community is hosted — supported values are <code>slack</code>, <code>discord</code>, and <code>discourse</code>.</li>
+<li><code>runllm-per-user-usage-limit</code>: The number of questions that should be allowed from a particular user on the chat widget.</li>
+<li><code>runllm-usage-limit-effective-days</code>: The time period after which the usage limit resets.</li>
+<li><code>runllm-usage-limit-message</code>: The message to be displayed when the usage limit is exceeded.</li>
 <li><code>runllm-assistant-routing-config</code>: Advanced routing config to control widget behavior within your site. The config should be a serialized dict of string to integer mapping, where the keys are URL prefixes, and values are assistant IDs. When the page URL matches a prefix in the dictionary, it will be routed to the specified assistant ID. Otherwise, we will fall back to <code>runllm-assistant-id</code>. We also support hiding the widget by using <code>&quot;&quot;</code> for the assistant ID. Please refer to the following two examples:<!-- -->
 <ul>
 <li>In the first example, we hide the widget for all URLs under <code>mysite/marketing</code>
