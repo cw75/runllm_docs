@@ -4,6 +4,17 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-14-2025
+
+### Improvements
+
+- Resolves the login bug impacting some users
+
+### New Features
+
+- Revamped Admin console UI
+- Enable web search followups for category 2 questions from admin console
+
 ## 1-13-2025
 
 ### New Features
