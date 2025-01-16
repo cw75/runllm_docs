@@ -4,6 +4,13 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-15-2025
+
+### Improvements
+
+- Resolves the login bug impacting some users
+- Resolves organization bugs
+
 ## 1-14-2025
 
 ### Improvements
