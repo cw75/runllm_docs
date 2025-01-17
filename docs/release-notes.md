@@ -4,6 +4,19 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-17-2025
+
+### New Features
+
+- Implements support staff handoff from the Chat Widget
+
+### Improvements
+
+- Fixed bug introduced in last push where we weren't correctly using fine-tuned models.
+- Fixed bug with chat message overflow on the Admin console
+- Chat filters on the UI are reset after switching between assistants
+
+
 ## 1-15-2025
 
 ### Improvements
