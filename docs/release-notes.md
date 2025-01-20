@@ -2,6 +2,13 @@
 sidebar_position: 11
 ---
 
+## 1-19-2025
+
+# Release Notes
+
+### Improvements
+- Improved recaptcha performance in chat widget.
+
 # Release Notes
 
 ## 1-17-2025
