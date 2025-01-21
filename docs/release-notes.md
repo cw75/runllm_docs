@@ -2,14 +2,17 @@
 sidebar_position: 11
 ---
 
-## 1-19-2025
-
 # Release Notes
+
+## 1-21-2025
+
+### Improvements
+- Fix bug where organization members could not view the chat history on admin console
+
+## 1-19-2025
 
 ### Improvements
 - Improved recaptcha performance in chat widget.
-
-# Release Notes
 
 ## 1-17-2025
 
