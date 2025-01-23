@@ -4,6 +4,14 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-23-2025
+
+### Improvements
+- Fixed a number of security vulnerabilities from package dependencies.
+- Enabled the ability to respond to Slack threads with a placeholder message when the channel is not configured with RunLLM.
+- Fixed a bug in notion data ingestion to skip non-existent pages.
+- UI improvements in a few components' spacing and alignment.
+
 ## 1-21-2025
 
 ### Improvements
