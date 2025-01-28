@@ -4,6 +4,13 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-27-2025
+
+### Improvements
+- Fix user email invitation template
+- Remove UI upvote and downvote button for follow up status update messages
+- General UI improvements in the admin console
+
 ## 1-23-2025
 
 ### Improvements
