@@ -4,6 +4,11 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-28-2025
+
+### New Features
+- Enable self-serve deployment registration and update
+
 ## 1-27-2025
 
 ### Improvements
