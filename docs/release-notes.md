@@ -4,6 +4,15 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-29-2025
+
+### Bug Fixes
+- Fix Discord deployment registration bug
+- Fix Slack message formatting issue
+
+### Improvements
+- In the "Ask a person" support email, default the reply-to email address to user's email
+
 ## 1-28-2025
 
 ### New Features
