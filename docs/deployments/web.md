@@ -163,3 +163,16 @@ You can customize many aspects of the appearance and behavior of the RunLLM Widg
             runllm-assistant-rounting-config="{\"https://www.mysite/docs\": 1, \"https://www.mysite/advanced\": 2}"
         />
         ```
+- `runllm-disclaimer`: A custom disclaimer to be shown to users on the chat widget. You can either use a string or a custom HTML component. For example, `runllm-disclaimer='A disclaimer with <a href="" target="_blank">link</a>'`.
+- `runllm-hide-trigger-button`: If set to "true", hides the trigger button on the chat widget. This is useful if you want to use your own component to control the widget's behavior.
+- `runllm-algolia-api-key`: API key for your Algolia account.
+- `runllm-algolia-application-id`: Application ID for your Algolia account.
+- `runllm-algolia-index-name`: Index name for your Algolia account.
+- `runllm-algolia-filters`: Filters to be applied to the Algolia search.
+
+## Javascript API
+
+RunLLM offers a Javascript API to control the chat widget's behavior from external components. We support the following methods:
+- `window.runllm.open()`: Opens the chat widget modal.
+- `window.runllm.close()`: Closes the chat widget modal.
+- `window.runllm.sendMessage(message: string)`: Opens the chat widget model, and sends a message to the widget on behalf of the user.

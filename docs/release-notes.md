@@ -4,6 +4,19 @@ sidebar_position: 11
 
 # Release Notes
 
+## 1-31-2025
+
+### Bug Fixes
+- Fixed organization member access to Autodocs PR features.
+
+### Improvements
+
+- Added javascript API to control chat widget behavior from external components.
+- Added support to specify a custom html disclaimer in chat widget.
+
+### Improvements
+- In the "Ask a person" support email, default the reply-to email address to user's email
+
 ## 1-29-2025
 
 ### Bug Fixes
