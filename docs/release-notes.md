@@ -4,6 +4,17 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-06-2026
+
+### Bug Fixes
+- Fixed organization member access to Autodoc Issues.
+- Fixed minor issue with deployment form rendering.
+
+### Improvements
+- Added support for managing slack channel handoff feature.
+- Recaptcha performance improvements to the chat widget.
+- Supports exporting current chat session as a JSON file.
+
 ## 1-31-2025
 
 ### Bug Fixes
