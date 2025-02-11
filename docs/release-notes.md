@@ -4,6 +4,11 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-10-2026
+
+### Bug Fixes
+- Fixed bug where disable web search function was not working.
+
 ## 2-06-2026
 
 ### Bug Fixes
