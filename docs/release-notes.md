@@ -4,12 +4,20 @@ sidebar_position: 11
 
 # Release Notes
 
-## 2-10-2026
+## 2-12-2025
+
+### Bug Fixes
+- Fixed bugs with AutoDocs PR.
+
+### Improvements
+- Makes minor UI tweaks to the admin console.
+
+## 2-10-2025
 
 ### Bug Fixes
 - Fixed bug where disable web search function was not working.
 
-## 2-06-2026
+## 2-06-2025
 
 ### Bug Fixes
 - Fixed organization member access to Autodoc Issues.
