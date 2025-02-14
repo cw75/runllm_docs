@@ -4,6 +4,15 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-14-2025
+
+### Bug Fixes
+- Fixes bug with Algolia search requests
+
+### Improvements
+- Greatly improves the assistants ability to respond to questions in the language of the user.
+- Makes minor UI tweaks to the AutoDocs and Chat History page.
+
 ## 2-12-2025
 
 ### Bug Fixes
