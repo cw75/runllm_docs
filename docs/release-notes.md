@@ -4,6 +4,15 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-19-2025
+
+### Improvements
+- Adds Topic Insights to the Admin Console
+- Adds support for sharing RunLLM chat sessions using a publicly accessible link.
+- Automatically inserts a URL prefix during the Web Data Source creation process based on the URL added by the user.
+- Updates the Admin Console UI to make it easier to work with.
+- Disables the Search Widget on mobile devices.
+
 ## 2-14-2025
 
 ### Bug Fixes
