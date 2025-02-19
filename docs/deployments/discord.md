@@ -4,16 +4,21 @@ sidebar_position: 3
 
 # Discord
 
-:::tip[To install RunLLM on Discord, please get in touch with us]
+1. From the RunLLM assistant overview page, navigate to the config tab, and
+   click "Add deployment"
+2. Select the Discord option and fill out the form &mdash; you will need your
+   server ID and channel ID.
+3. Select a response type and and reply mode. 
+4. Use the link at the bottom of the page to install the RunLLM app on your
+   Discord server.
+5. Click "Add", and you should be good to go!
 
-We're working on automating the Discord installation process, but for the being, please reach out.
+
+:::tip[Private channels require explicit invites]
+
+While joining a Discord server gives you access to all public channels, apps
+need to be explicitly invited to private channels. Please make sure to
+explicitly invite RunLLM to any private channels you'd like it to be a part of.
 
 :::
 
-1. Share the following information with the RunLLM team:
-    * Your RunLLM assistant ID
-    * Your Discord server (guild) ID
-    * The IDs of the channel(s) you want to add the RunLLM Discord app to
-    * Whether you want RunLLM to respond all messages or only respond when it's tagged
-    * Whether you want responses to be added to a new thread or sent as direct replies
-2. Once you provide this information, the RunLLM team will share a Discord installation link with you. Once you authorize the RunLLM app, it will automatically be enabled on the channel(s) you specified.
