@@ -53,6 +53,9 @@ The user experience looks like this (**demo video coming soon!**):
 2. RunLLM provides an answer.
 3. RunLLM looks for topics related to the answer generated above; if there are any related pieces of information, it generates a follow-up message explaining best practices related to the topic at hand.
 
+### Notify on Documentation Inconsistencies
+
+RunLLM will preemptively follow up in conversations that have been flagged as relying on potentially inconsistent documentation. Learn more about how inconsistency detection works [here](autodocs/inconsistencies). 
 
 ### Support Team Handoff
 
