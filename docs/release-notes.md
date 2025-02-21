@@ -4,6 +4,14 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-20-2025
+
+### Bug Fixes
+- Fixes bug some issues with Web Data Sources ingestion.
+
+### Improvements
+- Adds new overview page to the Admin Console.
+
 ## 2-19-2025
 
 ### Improvements
