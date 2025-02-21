@@ -31,6 +31,12 @@ When typing out the correct answer, we recommend **providing a detailed explanat
 
 :::tip[Instant learning can only be triggered by your team]
 
-To prevent malicious from teaching RunLLM inaccurate information, RunLLM will only activate Insatnt Learning if the Slack message is sent by someone with an @company.com email address. When Instant Learning happens, you will see an ephemeral message on Slack acknowledging the update.
+To prevent malicious from teaching RunLLM inaccurate information, RunLLM will only activate Instant Learning if the Slack message is sent by someone with an @company.com email address. When Instant Learning happens, you will see an ephemeral message on Slack acknowledging the update.
 
 :::
+
+### Validating Instant Learning Knowledge
+
+It is often helpful to have guardrails in place to ensure that the new knowledge you've provided is accurate. It is easy for information to become stale the documentation or in your support team's heads.
+
+Thus, every time instant learning is triggered, RunLLM will search against the existing data sources for any contradictions. If any are found, the conversation will be flagged as a [documentation inconsistency](autodocs/inconsistencies), which can be viewed on the Admin UI. RunLLM will also follow up in the conversation where instant learning was triggered.
