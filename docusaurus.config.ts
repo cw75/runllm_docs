@@ -70,8 +70,8 @@ const config: Config = {
           position: 'right',
         },
         {
-          href: "https://runllm.com/early-access",
-          label: "Early Access",
+          href: "https://app.runllm.com",
+          label: "Sign Up",
           position: 'right',
         },
         {
