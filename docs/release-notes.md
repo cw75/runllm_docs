@@ -4,6 +4,18 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-21-2025
+
+### Bug Fixes
+- Fixes UI issues with the Admin Console.
+- Fixes bug where some users are unable to access the Admin Console.
+
+### Improvements
+- Adds RunLLM chat widget to the Admin Console.
+- Makes minor UI improvements to the Admin Console.
+- Adds new bulk export button for chat history to the Admin Console.
+- Changes formatting of Slack Support Handoff messages.
+
 ## 2-20-2025
 
 ### Bug Fixes
