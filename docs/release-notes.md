@@ -4,6 +4,11 @@ sidebar_position: 11
 
 # Release Notes
 
+## 2-22-2025
+
+### Bug Fixes
+- Fixes various UI issues with the Admin Console.
+
 ## 2-21-2025
 
 ### Bug Fixes
