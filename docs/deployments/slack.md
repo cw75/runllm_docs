@@ -6,11 +6,9 @@ sidebar_position: 2
 
 To install the RunLLM Slackbot, follow these steps: 
 
-1. Navigate to the [RunLLM Slack installation link](https://api.runllm.com/slack/install), and authorize the RunLLM Slackbot to have access to the target workspace.
-2. Navigate to the [RunLLM admin UI](https://app.runllm.com) and find your API key in the bottom left corner. Copy your API key.
-3. On the RunLLM admin UI, note down the ID of your assistant. You will find this in the URL of the assistant details page, which will be of the form: `https://app.runllm.com/assistant/<ID>`
-4. In your Slack workspace, run `/set-runllm <api-key> <assistant-id>`.
-5. Add the RunLLM Slackbot to the desired channel and tag it (`@RunLLM`) along with a question.. The bot will respond to any questions asked in a thread.
+1. Navigate to the config tab on the [RunLLM dashboard](https://app.runllm.com) and select Slack. 
+2. You will be redirected to Slack and asked to install the RunLLM app in your workspace. 
+3. Add the RunLLM Slackbot to the desired channel and tag it (`@RunLLM`) along with a question. The bot will respond to any questions asked in a thread.
 
 ### Additional Configuration
 

@@ -8,11 +8,9 @@ RunLLM offers a chat widget that you can deploy out of the box on any website or
 1. If you can add custom HTML or Javascript to your site, please follow the instructions for deploying with [custom JS or HTML](#custom-js-or-html).
 2. If you're using a specific documentation framework ([Docusaurus](#docusaurus), [MkDocs](#mkdocs), [GitBook](#gitbook), or [Sphinx](#sphinx)), please follow the relevant instructions for each of those frameworks.
 
-:::info[Please contact us after installing the widget]
-
-To prevent abuse, RunLLM uses reCAPTCHA to validate requests from your site. When you install the widget, you will get an error message indicating that requests are being rejected. Please reach out to the RunLLM team to ensure that requests from your domain can be allowed.
-
-:::
+To install the RunLLM widget:
+1. Follow the instructions below to add the widget to your website based on the framework you're using. You will need your assistant ID (which is in your assistant URL: `app.runllm.com/assistant/<ID>`), and you can [configure the widget](#configuration) with a variety of parameters. 
+2. Go to the config tab on the RunLLM dashboard, and click "Add deployment" &mdash; you will be asked to enter your website URL, which enables the widget to communicate with the RunLLM API. 
 
 ## Deployment Options
 

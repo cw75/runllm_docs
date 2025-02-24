@@ -39,4 +39,4 @@ To prevent malicious from teaching RunLLM inaccurate information, RunLLM will on
 
 It is often helpful to have guardrails in place to ensure that the new knowledge you've provided is accurate. It is easy for information to become stale the documentation or in your support team's heads.
 
-Thus, every time instant learning is triggered, RunLLM will search against the existing data sources for any contradictions. If any are found, the conversation will be flagged as a [documentation inconsistency](autodocs/inconsistencies), which can be viewed on the Admin UI. RunLLM will also follow up in the conversation where instant learning was triggered.
+Thus, every time instant learning is triggered, RunLLM will search against the existing data sources for any contradictions. If any are found, the conversation will be flagged as a [documentation inconsistency](issues), which can be viewed on the Admin UI. RunLLM will also follow up in the conversation where instant learning was triggered.

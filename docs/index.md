@@ -4,21 +4,22 @@ sidebar_position: 1
 
 # RunLLM Overview
 
-RunLLM is an AI-powered technical support engineer that saves your team time and improves customer experience by providing instant answers to customer questions. Its high-quality answers help support, engineering, and product teams focus on more important tasks.
+RunLLM is an AI-powered support engineer that save syour team time, accelerates customer adoption, and generates insights that help you better understand your customers. RunLLM is purpose-built for highly-technical product and focuses on delivering the highest quality answers and insights possible. RunLLM goes far beyond a basic chatbot by checking in with users, validating code, and sharing alternative solutions &mdash; all to maximize the chances that your users are successful.
 
-RunLLM learns about your products by reading your documentation, guides, APIs, and other data sources. Using a mix of custom data engineering, fine-tuned language models, and multi-LLM agents, it provides precise answers and valuable customer insights.
+Like a good support engineer, RunLLM starts by learning everything it can about your product &mdash; product documentation, guides, APIs, past support tickets, and [more](/data-sources) are all fair game. Using a mix advanced data engineering, fine-tuned language models per-customer, and and multi-LLM agents, RunLLM uses that expertise to provide precise answers and customer insights.
 
 * **Save Time**: Automate support processes to reduce workload for support and engineering teams.
 * **Improve Customer Experience**: Provide instant, accurate answers to enhance customer satisfaction.
-* **Generate Valuable Insights**: Gain insights from customer interactions to improve product and documentation.
+* **Generate Deeper Insights**: Insights from customer conversations can help you improve your product and documentation and better undersatnd customer needs.
 
 ## Key Features
 
-* Highest-Quality Answers: Accurate, contextually appropriate responses to customer inquiries.
-* Strong Guardrails: Prevents AI from generating off-topic or inaccurate responses.
-* Adaptive Chat: Human-like, multimodal interactions for richer customer engagement.
-* Data Connectors: Connect easily to product documentation, APIs, and guides.
-* Flexible Deployment: Deploy to Slack, Discord, Zendesk, or embed on your website. You can also use the RunLLM to build custom experiences.
+* Precise Answers: RunLLM provides the accurate, contextually appropriate responses that technical users need while avoids guessing or hallucinations.
+* [Instant Learning](/instant-learning): If RunLLM gets an answer wrong, you can teach it the right answer immediately. It will even tell you why it got the answer wrong and whether it found issues in your documentation.
+* [Followups](/chat-ux): Rather than stopping at a single answer, RunLLM does everything it can to make sure your users are successful &mdash; searching the internet, sharing alternative solutions, and regular check-ins.
+* [Code Execution](/chat-ux#code-execution): Technical answers often involve complicated code. When RunLLM generates an answer, it can execute the code in the background for validation and debug any issues that come up.
+* [Data Connectors](/data-sources): RunLLM has a variety of pre-built data connectors that allow you to teach it everything you can about how your product works.
+* [Flexible Deployment](/deployments): Deploy to Slack, Discord, Zendesk, or embed on your website. You can also use the RunLLM API to build custom experiences.
 * Insights and Analytics: Topic modeling, documentation improvement suggestions, and weekly summary digests.
 
 ## Use cases

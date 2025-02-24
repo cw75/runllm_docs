@@ -8,7 +8,7 @@ RunLLM focuses on delivering the highest-quality answers possible, which means t
 
 There are three key techniques we use to deliver gold-standard technical support answers: (1) [custom data engineering](#custom-data-engineering), (2) [fine-tuned LLMs](#fine-tuned-llms), and (3) [multi-LLM agents](#multi-llm-agents). At a high-level, here's how the full RunLLM architecture looks: 
 
-![Architecture Overview](./assets/Architecture%20Overview.png)
+![Architecture Overview](https://cdn.prod.website-files.com/67ace557c186b0fcca333a59/67ad51d192e8cb5524507c39_image%20full%201.png)
 
 This architecture allows us to provide clear, concise, and actionable answers while innovating on our [chat UX](/chat-ux) and helping you understand your customers' problems & goals. Let's dive into each one of these.
 

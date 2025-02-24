@@ -55,7 +55,7 @@ The user experience looks like this (**demo video coming soon!**):
 
 ### Notify on Documentation Inconsistencies
 
-RunLLM will preemptively follow up in conversations that have been flagged as relying on potentially inconsistent documentation. Learn more about how inconsistency detection works [here](autodocs/inconsistencies). 
+RunLLM will preemptively follow up in conversations that have been flagged as relying on potentially inconsistent documentation. Learn more about how inconsistency detection works [here](issues). 
 
 ### Support Team Handoff
 
