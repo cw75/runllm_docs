@@ -4,6 +4,15 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-3-2025
+
+### Bug Fixes
+- Fixes various UI issues with the Admin Console.
+
+### Improvements
+- Adds support for adding code files in the File Data Source
+- Allow users to edit assistant details
+
 ## 2-23-2025
 
 ### Bug Fixes
