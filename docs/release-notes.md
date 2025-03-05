@@ -4,6 +4,15 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-4-2025
+
+### Bug Fixes
+- Fixes the nav bar missing on the Assistant Config page
+- Fixes various UI issues with the Admin Console.
+
+### Improvements
+- Adds notification badges to the Ask AI button
+
 ## 3-3-2025
 
 ### Bug Fixes
