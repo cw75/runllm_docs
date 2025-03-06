@@ -122,7 +122,10 @@ You can customize many aspects of the appearance and behavior of the RunLLM Widg
 
 **Required Parameters**
 
-- `id`: This must be `runllm-widget` for our script to locate itself in the page.
+- `id`: This must be `runllm-widget-script` for our script to locate itself in the page.
+- `type`: This must be `module` for our script to be loaded as a module.
+- `crossorigin`: This must be `true` for the widget to work properly on certain frameworks (e.g. Sphinx).
+- `src`: This must be `https://widget.runllm.com` for our script to be loaded from our CDN.
 - `runllm-assistant-id`: ID of assistant to use. This value is provided by RunLLM. If you are unsure which value to use here, please contact us.
 - `runllm-position`: Specifies where on the page to position the widget. Possible values for this parameter are: `TOP_LEFT`, `TOP_RIGHT`, `BOTTOM_LEFT`, `BOTTOM_RIGHT`
 
