@@ -27,6 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
   script.src = "https://widget.runllm.com";
 
   script.setAttribute("version", "stable");
+  script.setAttribute("crossorigin", "true");
   script.setAttribute("runllm-keyboard-shortcut", "Mod+j");
   script.setAttribute("runllm-name", "<ASSISTANT_NAME>");
   script.setAttribute("runllm-position", "BOTTOM_RIGHT | BOTTOM_LEFT | TOP_LEFT | TOP_RIGHT");
@@ -41,9 +42,10 @@ Alternately, you can also add a custom HTML `script` tag to configure the widget
 
 ```html
 <script
-  type="text/javascript"
+  type="module"
   id="runllm-widget-script"
   src="https://widget.runllm.com"
+  crossorigin="true"
   version="stable"
   runllm-keyboard-shortcut="Mod+j"
   runllm-name="<ASSISTANT_NAME>"
@@ -63,6 +65,7 @@ To add RunLLM to Docusarus, add the following snippet to your `docusaurus.config
       id: "runllm-widget-script",
       type: "module",
       src: "https://widget.runllm.com",
+      crossorigin: "true",
       "runllm-name": "<ASSISTANT_NAME>",
       "runllm-assistant-id": "<ASSISTANT_ID>",
       "runllm-position": "BOTTOM_RIGHT | BOTTOM_LEFT | TOP_RIGHT | TOP_LEFT",
