@@ -27,6 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
   script.src = "https://widget.runllm.com";
 
   script.setAttribute("version", "stable");
+  script.setAttribute("crossorigin", "true");
   script.setAttribute("runllm-keyboard-shortcut", "Mod+j");
   script.setAttribute("runllm-name", "<ASSISTANT_NAME>");
   script.setAttribute("runllm-position", "BOTTOM_RIGHT | BOTTOM_LEFT | TOP_LEFT | TOP_RIGHT");
@@ -41,9 +42,10 @@ Alternately, you can also add a custom HTML `script` tag to configure the widget
 
 ```html
 <script
-  type="text/javascript"
+  type="module"
   id="runllm-widget-script"
   src="https://widget.runllm.com"
+  crossorigin="true"
   version="stable"
   runllm-keyboard-shortcut="Mod+j"
   runllm-name="<ASSISTANT_NAME>"
@@ -63,6 +65,7 @@ To add RunLLM to Docusarus, add the following snippet to your `docusaurus.config
       id: "runllm-widget-script",
       type: "module",
       src: "https://widget.runllm.com",
+      crossorigin: "true",
       "runllm-name": "<ASSISTANT_NAME>",
       "runllm-assistant-id": "<ASSISTANT_ID>",
       "runllm-position": "BOTTOM_RIGHT | BOTTOM_LEFT | TOP_RIGHT | TOP_LEFT",
@@ -122,7 +125,10 @@ You can customize many aspects of the appearance and behavior of the RunLLM Widg
 
 **Required Parameters**
 
-- `id`: This must be `runllm-widget` for our script to locate itself in the page.
+- `id`: This must be `runllm-widget-script` for our script to locate itself in the page.
+- `type`: This must be `module` for our script to be loaded as a module.
+- `crossorigin`: This must be `true` for the widget to work properly on certain frameworks (e.g. Sphinx).
+- `src`: This must be `https://widget.runllm.com` for our script to be loaded from our CDN.
 - `runllm-assistant-id`: ID of assistant to use. This value is provided by RunLLM. If you are unsure which value to use here, please contact us.
 - `runllm-position`: Specifies where on the page to position the widget. Possible values for this parameter are: `TOP_LEFT`, `TOP_RIGHT`, `BOTTOM_LEFT`, `BOTTOM_RIGHT`
 
