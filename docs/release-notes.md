@@ -4,6 +4,11 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-18-2025
+
+### Improvements
+- Adds a new custome field in chat widget to allow users to specify the text of ask-a-person button.
+
 ## 3-11-2025
 
 ### Bug Fixes

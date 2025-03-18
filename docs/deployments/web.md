@@ -143,6 +143,8 @@ You can customize many aspects of the appearance and behavior of the RunLLM Widg
 - `runllm-theme-color`: A hex color code for your brand color; the widget will automatically use this as the main color.
 - `runllm-brand-logo`: A URL pointing to your product logo. 
 - `runllm-support-email`: If specified, RunLLM will gives users the option to continue a conversation with your support team by starting an email thread. The current conversation's context will be included.
+- `runllm-disable-ask-a-person`: If set to "true", hides the 'Ask a person' button in the message actions.
+- `runllm-ask-a-person-button-text`: When set, replaces the 'Ask a person' text in the message actions with your own customized value.
 - `runllm-floating-button-text`: When set, replaces the 'Ask AI' text in the floating button with your own customized value.
 - `runllm-join-community-text`: When set, replaces the 'Join our Community' text in the modal button with your own customized value.
 - `runllm-community-url`: URL used for users to join your community. If a URL is provided, a banner will be shown allowing users to click and join your community. If no URL is provided, there will be no banner shown.
