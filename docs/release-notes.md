@@ -4,6 +4,17 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-20-2025
+
+### Bug Fixes
+- Fixes a bug when validating assistant creation limit for certain organization users.
+- Fixes a bug where the Zendesk app chat does not work properly.
+- Improved reliability of data source ingestions.
+
+### Improvements
+- Improves slack follow-up message formatting with better markdowns.
+- Enables support handoff feature for Discord and Chat widget, in addition to already supported Slack.
+
 ## 3-18-2025
 
 ### Improvements
