@@ -4,6 +4,15 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-24-2025
+
+### Bug Fixes
+- Fixes UI issues with asssitant description updates.
+- Fixes a bug where we show empty user message blocks in the chat history.
+
+### Improvements
+- Allows adding files to existing ones in the file data source.
+
 ## 3-20-2025
 
 ### Bug Fixes
