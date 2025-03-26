@@ -4,6 +4,16 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-26-2025
+
+### Bug Fixes
+- Fixes a bug when handling attachments in Zendesk Support App.
+
+### Improvements
+- Adds support for ingesting Zendesk help center articles.
+- Adds insights to show number of irrelevant unanswered sessions in UI.
+- Improves the insights page UI.
+
 ## 3-24-2025
 
 ### Bug Fixes
