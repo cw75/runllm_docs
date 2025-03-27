@@ -4,6 +4,14 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-27-2025
+
+### Bug Fixes
+- Improves reliability of web data source ingestion.
+
+### Improvements
+- Adds support for enabling instant learning in admin UI.
+
 ## 3-26-2025
 
 ### Bug Fixes
