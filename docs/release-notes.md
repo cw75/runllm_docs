@@ -4,6 +4,13 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-28-2025
+
+### Improvements
+- Adds support for troubleshooting/triage decision trees in Slack conversations.
+
+### Improvements
+
 ## 3-27-2025
 
 ### Bug Fixes
