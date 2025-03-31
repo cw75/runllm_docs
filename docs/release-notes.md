@@ -4,6 +4,11 @@ sidebar_position: 11
 
 # Release Notes
 
+## 3-31-2025
+
+### Improvements
+- When an admin user downvotes a question in slack, a feedback form followup allows them to immediately tutor the bot and improve future answers.
+
 ## 3-28-2025
 
 ### Improvements
