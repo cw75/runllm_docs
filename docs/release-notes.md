@@ -4,6 +4,14 @@ sidebar_position: 11
 
 # Release Notes
 
+## 4-02-2025
+
+### Bug Fixes
+- Fixes a bug data source config was not accessible on the admin UI.
+
+### Improvements
+- Adds support for searching for document content within data sources.
+
 ## 3-31-2025
 
 ### Improvements
