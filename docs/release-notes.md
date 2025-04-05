@@ -4,6 +4,12 @@ sidebar_position: 11
 
 # Release Notes
 
+## 4-05-2025
+
+### Improvements
+- Adds hierarchy to topic clustering.
+- Adds "Powered by" to the footer in the Chat Widget.
+
 ## 4-02-2025
 
 ### Bug Fixes
