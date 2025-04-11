@@ -4,6 +4,16 @@ sidebar_position: 11
 
 # Release Notes
 
+
+### Improvements
+- Includes the current documentation page's content as context when answering questions from the chat widget.
+- Improves the quality of web search results returned as followups.
+- Adds support for ingesting a large number of github repos for an assistant.
+
+### Bug Fixes
+- Fixes slowness and certain timeout errors for the vLLM assistant.
+- Various UI fixes
+
 ## 4-05-2025
 
 ### Improvements
