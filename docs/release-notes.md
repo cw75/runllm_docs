@@ -4,6 +4,17 @@ sidebar_position: 11
 
 # Release Notes
 
+## 4-16-2025
+
+### Improvements
+- Adds the Salesforce Data Connector
+- Adds the Discourse Deployment Integration
+- Introduces the new Insights UI
+
+### Bug Fixes
+- Removes the sources from followups
+
+## 4-10-2025
 
 ### Improvements
 - Includes the current documentation page's content as context when answering questions from the chat widget.
