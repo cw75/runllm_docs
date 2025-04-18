@@ -4,6 +4,13 @@ sidebar_position: 11
 
 # Release Notes
 
+## 4-18-2025
+
+### Bug Fixes
+- Fixes an issue with the Google Drive integration
+- Fixes an issue with attachments on Discord
+- Various bug fixes with the Admin UI
+
 ## 4-16-2025
 
 ### Improvements
