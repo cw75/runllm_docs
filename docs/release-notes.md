@@ -4,9 +4,22 @@ sidebar_position: 11
 
 # Release Notes
 
+## 4-25-2025
+
+### Bug Fixes
+
+- support editing key data source configs through data source
+- Fix chat widget document scroll issue
+- Improve autodoc PR formatting and descriptioissue
+- Impersonate slack cross-post using zendesk's user profilissue
+- Add support for filename regex filters
+- Add footer to alt suggestions followuissue
+- Display documentation sources on insights pagissue
+
 ## 4-18-2025
 
 ### Bug Fixes
+
 - Fixes an issue with the Google Drive integration
 - Fixes an issue with attachments on Discord
 - Various bug fixes with the Admin UI
@@ -14,46 +27,55 @@ sidebar_position: 11
 ## 4-16-2025
 
 ### Improvements
+
 - Adds the Salesforce Data Connector
 - Adds the Discourse Deployment Integration
 - Introduces the new Insights UI
 
 ### Bug Fixes
+
 - Removes the sources from followups
 
 ## 4-10-2025
 
 ### Improvements
+
 - Includes the current documentation page's content as context when answering questions from the chat widget.
 - Improves the quality of web search results returned as followups.
 - Adds support for ingesting a large number of github repos for an assistant.
 
 ### Bug Fixes
+
 - Fixes slowness and certain timeout errors for the vLLM assistant.
 - Various UI fixes
 
 ## 4-05-2025
 
 ### Improvements
+
 - Adds hierarchy to topic clustering.
 - Adds "Powered by" to the footer in the Chat Widget.
 
 ## 4-02-2025
 
 ### Bug Fixes
+
 - Fixes a bug data source config was not accessible on the admin UI.
 
 ### Improvements
+
 - Adds support for searching for document content within data sources.
 
 ## 3-31-2025
 
 ### Improvements
+
 - When an admin user downvotes a question in slack, a feedback form followup allows them to immediately tutor the bot and improve future answers.
 
 ## 3-28-2025
 
 ### Improvements
+
 - Adds support for troubleshooting/triage decision trees in Slack conversations.
 
 ### Improvements
@@ -61,17 +83,21 @@ sidebar_position: 11
 ## 3-27-2025
 
 ### Bug Fixes
+
 - Improves reliability of web data source ingestion.
 
 ### Improvements
+
 - Adds support for enabling instant learning in admin UI.
 
 ## 3-26-2025
 
 ### Bug Fixes
+
 - Fixes a bug when handling attachments in Zendesk Support App.
 
 ### Improvements
+
 - Adds support for ingesting Zendesk help center articles.
 - Adds insights to show number of irrelevant unanswered sessions in UI.
 - Improves the insights page UI.
@@ -79,68 +105,82 @@ sidebar_position: 11
 ## 3-24-2025
 
 ### Bug Fixes
+
 - Fixes UI issues with asssitant description updates.
 - Fixes a bug where we show empty user message blocks in the chat history.
 
 ### Improvements
+
 - Allows adding files to existing ones in the file data source.
 
 ## 3-20-2025
 
 ### Bug Fixes
+
 - Fixes a bug when validating assistant creation limit for certain organization users.
 - Fixes a bug where the Zendesk app chat does not work properly.
 - Improved reliability of data source ingestions.
 
 ### Improvements
+
 - Improves slack follow-up message formatting with better markdowns.
 - Enables support handoff feature for Discord and Chat widget, in addition to already supported Slack.
 
 ## 3-18-2025
 
 ### Improvements
+
 - Adds a new custome field in chat widget to allow users to specify the text of ask-a-person button.
 
 ## 3-11-2025
 
 ### Bug Fixes
+
 - Fixes various UI issues with the Admin Console.
 
 ## 3-4-2025
 
 ### Bug Fixes
+
 - Fixes the nav bar missing on the Assistant Config page
 - Fixes various UI issues with the Admin Console.
 
 ### Improvements
+
 - Adds notification badges to the Ask AI button
 
 ## 3-3-2025
 
 ### Bug Fixes
+
 - Fixes various UI issues with the Admin Console.
 
 ### Improvements
+
 - Adds support for adding code files in the File Data Source
 - Allow users to edit assistant details
 
 ## 2-23-2025
 
 ### Bug Fixes
+
 - Fixes various UI issues with the Admin Console.
 
 ## 2-22-2025
 
 ### Bug Fixes
+
 - Fixes various UI issues with the Admin Console.
 
 ## 2-21-2025
 
 ### Bug Fixes
+
 - Fixes UI issues with the Admin Console.
 - Fixes bug where some users are unable to access the Admin Console.
 
 ### Improvements
+
 - Adds RunLLM chat widget to the Admin Console.
 - Makes minor UI improvements to the Admin Console.
 - Adds new bulk export button for chat history to the Admin Console.
@@ -149,14 +189,17 @@ sidebar_position: 11
 ## 2-20-2025
 
 ### Bug Fixes
+
 - Fixes bug some issues with Web Data Sources ingestion.
 
 ### Improvements
+
 - Adds new overview page to the Admin Console.
 
 ## 2-19-2025
 
 ### Improvements
+
 - Adds Topic Insights to the Admin Console
 - Adds support for sharing RunLLM chat sessions using a publicly accessible link.
 - Automatically inserts a URL prefix during the Web Data Source creation process based on the URL added by the user.
@@ -166,32 +209,39 @@ sidebar_position: 11
 ## 2-14-2025
 
 ### Bug Fixes
+
 - Fixes bug with Algolia search requests
 
 ### Improvements
+
 - Greatly improves the assistants ability to respond to questions in the language of the user.
 - Makes minor UI tweaks to the AutoDocs and Chat History page.
 
 ## 2-12-2025
 
 ### Bug Fixes
+
 - Fixed bugs with AutoDocs PR.
 
 ### Improvements
+
 - Makes minor UI tweaks to the admin console.
 
 ## 2-10-2025
 
 ### Bug Fixes
+
 - Fixed bug where disable web search function was not working.
 
 ## 2-06-2025
 
 ### Bug Fixes
+
 - Fixed organization member access to Autodoc Issues.
 - Fixed minor issue with deployment form rendering.
 
 ### Improvements
+
 - Added support for managing slack channel handoff feature.
 - Recaptcha performance improvements to the chat widget.
 - Supports exporting current chat session as a JSON file.
@@ -199,6 +249,7 @@ sidebar_position: 11
 ## 1-31-2025
 
 ### Bug Fixes
+
 - Fixed organization member access to Autodocs PR features.
 
 ### Improvements
@@ -207,25 +258,30 @@ sidebar_position: 11
 - Added support to specify a custom html disclaimer in chat widget.
 
 ### Improvements
+
 - In the "Ask a person" support email, default the reply-to email address to user's email
 
 ## 1-29-2025
 
 ### Bug Fixes
+
 - Fix Discord deployment registration bug
 - Fix Slack message formatting issue
 
 ### Improvements
+
 - In the "Ask a person" support email, default the reply-to email address to user's email
 
 ## 1-28-2025
 
 ### New Features
+
 - Enable self-serve deployment registration and update
 
 ## 1-27-2025
 
 ### Improvements
+
 - Fix user email invitation template
 - Remove UI upvote and downvote button for follow up status update messages
 - General UI improvements in the admin console
@@ -233,6 +289,7 @@ sidebar_position: 11
 ## 1-23-2025
 
 ### Improvements
+
 - Fixed a number of security vulnerabilities from package dependencies.
 - Enabled the ability to respond to Slack threads with a placeholder message when the channel is not configured with RunLLM.
 - Fixed a bug in notion data ingestion to skip non-existent pages.
@@ -241,11 +298,13 @@ sidebar_position: 11
 ## 1-21-2025
 
 ### Improvements
+
 - Fix bug where organization members could not view the chat history on admin console
 
 ## 1-19-2025
 
 ### Improvements
+
 - Improved recaptcha performance in chat widget.
 
 ## 1-17-2025
@@ -259,7 +318,6 @@ sidebar_position: 11
 - Fixed bug introduced in last push where we weren't correctly using fine-tuned models.
 - Fixed bug with chat message overflow on the Admin console
 - Chat filters on the UI are reset after switching between assistants
-
 
 ## 1-15-2025
 
@@ -284,7 +342,6 @@ sidebar_position: 11
 ### New Features
 
 - Support for Organizations on Admin Console
-
 
 ## 1-10-2025
 
@@ -319,7 +376,6 @@ sidebar_position: 11
 ### New Features
 
 - Implemented support handoff feature where Discord and Slack threads can be copied into an internal support team Slack channel, and any answers from there are propagated back to the original user thread.
-
 
 ## 12-18-2024
 
@@ -460,8 +516,8 @@ sidebar_position: 11
 ### New Feature
 
 - Introducing Automated Documentation PR Generation! Please view the video demos here:
-    - https://www.loom.com/share/8ba17ee65b22408c9fd3c4ac35124cfa
-    - https://www.loom.com/share/eb85a05082384a28a1605e064d9421d1
+  - https://www.loom.com/share/8ba17ee65b22408c9fd3c4ac35124cfa
+  - https://www.loom.com/share/eb85a05082384a28a1605e064d9421d1
 
 ## 10-02-2024
 
@@ -520,8 +576,8 @@ sidebar_position: 11
 
 - **Web Data Sources**: Introduced an asynchronous crawler for web data sources, significantly enhancing the speed and reliability of data collection.
 - **Model Performance**:
-    - Upgraded to the GPT-4o mini model for fine-tuning, improving efficiency and responsiveness.
-    - Updated session name summarization to utilize the GPT-4o mini model for better accuracy.
+  - Upgraded to the GPT-4o mini model for fine-tuning, improving efficiency and responsiveness.
+  - Updated session name summarization to utilize the GPT-4o mini model for better accuracy.
 
 ### Bug Fixes
 
