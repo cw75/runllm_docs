@@ -10,7 +10,7 @@ sidebar_position: 11
 
 - support editing key data source configs through data source
 - Fix chat widget document scroll issue
-- Improve autodoc PR formatting and descriptioissue
+- improved support workflow by using Zendesk commenter's name and avatar when cross-posting the message to Slack
 - Impersonate slack cross-post using zendesk's user profilissue
 - Add support for filename regex filters
 - Add footer to alt suggestions followuissue
