@@ -8,14 +8,14 @@ sidebar_position: 11
 
 ### Bug Fixes
 
-- Fix chat widget document scroll
+- Fixes chat widget document scroll
 
 ### Improvements
 
-- Add Support editing key data source configs through data source card
-- Add support for filename regex filters
-- Add footer to alt suggestions followup
-- Add Display documentation sources on insights page
+- Adds Support editing key data source configs through data source card
+- Adds support for filename regex filters
+- Adds footer to alt suggestions followup
+- Adds Display documentation sources on insights page
 - Improves autodoc PR formatting and description
 - Improves support workflow by using Zendesk commenter's name and avatar when cross-posting the message to Slack
 
