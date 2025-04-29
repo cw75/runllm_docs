@@ -4,6 +4,16 @@ sidebar_position: 11
 
 # Release Notes
 
+## 4-28-2025
+
+### Bug Fixes
+
+- Improves chat widget loading time
+
+### Improvements
+
+- Adding support for product versions
+
 ## 4-25-2025
 
 ### Bug Fixes
