@@ -4,6 +4,16 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-5-2025
+
+### New Features
+
+- Support Slack app whitelabeling
+
+### Improvements
+
+- Improves data source registration error surfacing
+
 ## 4-28-2025
 
 ### Bug Fixes
