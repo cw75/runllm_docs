@@ -4,6 +4,12 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-14-2025
+
+### Bug Fixes
+
+- Fixes a bug with ingesting Salesforce tickets and knowledge articles
+
 ## 5-5-2025
 
 ### New Features
