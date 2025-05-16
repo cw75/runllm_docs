@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # RunLLM Overview
 
-RunLLM is an AI-powered support engineer that save syour team time, accelerates customer adoption, and generates insights that help you better understand your customers. RunLLM is purpose-built for highly-technical product and focuses on delivering the highest quality answers and insights possible. RunLLM goes far beyond a basic chatbot by checking in with users, validating code, and sharing alternative solutions &mdash; all to maximize the chances that your users are successful.
+RunLLM is an AI-powered support engineer that saves your team time, accelerates customer adoption, and generates insights that help you better understand your customers. RunLLM is purpose-built for highly-technical product and focuses on delivering the highest quality answers and insights possible. RunLLM goes far beyond a basic chatbot by checking in with users, validating code, and sharing alternative solutions &mdash; all to maximize the chances that your users are successful.
 
 Like a good support engineer, RunLLM starts by learning everything it can about your product &mdash; product documentation, guides, APIs, past support tickets, and [more](/data-sources) are all fair game. Using a mix advanced data engineering, fine-tuned language models per-customer, and and multi-LLM agents, RunLLM uses that expertise to provide precise answers and customer insights.
 
