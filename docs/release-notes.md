@@ -4,6 +4,12 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-16-2025
+
+### Improvements
+
+-  Adds support for attachments in the SDK
+
 ## 5-14-2025
 
 ### Bug Fixes
