@@ -4,6 +4,12 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-19-2025
+
+### Improvements
+
+-  Adds Freshdesk as a new deployment option
+
 ## 5-16-2025
 
 ### Improvements
