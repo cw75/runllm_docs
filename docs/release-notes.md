@@ -4,6 +4,14 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-21-2025
+
+### Bug Fixes
+
+- Fixes an issue with Freshdesk deployments where the instance url and ticket url don't match
+- Fixes an issue with the Zendesk app that doesn't retrieve all the messages for a chat session
+- Fixes issues with the Discourse data loader
+
 ## 5-19-2025
 
 ### Improvements

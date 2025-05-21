@@ -26,4 +26,4 @@ RunLLM can help you maintain your Freshdesk support platform by automatically re
         * Content: Simple
             * Select the following: Ticket Id, Ticket Subject, Description, Ticket URL
     Click "Preview", then "Save"
-4. **Create a deployment on RunLLM**: Go to the RunLLM admin dashboard and navigate to the `Config` tab for your deployment. Click `Add deployment` and select Freshdesk. Enter the base URL of your Freshdesk instance (e.g., `https://runllm.freshdesk.com`) and the API key you created in step 2. Hit save, and you're done!
+4. **Create a deployment on RunLLM**: Go to the RunLLM admin dashboard and navigate to the `Config` tab for your deployment. Click `Add deployment` and select Freshdesk. Enter the base URL of your Freshdesk instance (e.g., `https://runllm.freshdesk.com`), the domain of the ticket url (e.g. support.runllm.com), and the API key you created in step 2. Hit save, and you're done!
