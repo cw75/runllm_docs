@@ -4,6 +4,12 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-22-2025
+
+### Bug Fixes
+
+- Fixes an issue with recursive citations
+
 ## 5-21-2025
 
 ### Bug Fixes
