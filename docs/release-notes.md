@@ -4,6 +4,17 @@ sidebar_position: 11
 
 # Release Notes
 
+## 5-28-2025
+
+### Bug Fixes
+- Fixed a number of issues in Freshdesk data source ingestion.
+- Fixed a number of issues that failed Autodoc PR generation.
+- Fixed a bug where we show misleading 'Suggestions Ready' information in Autodoc UI.
+
+### Improvements
+- Added support for draft-responding to Salesforce Cases.
+- Added support for Plain.
+
 ## 5-22-2025
 
 ### Bug Fixes
