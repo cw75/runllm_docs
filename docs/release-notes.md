@@ -14,6 +14,7 @@ sidebar_position: 11
 ### Improvements
 - Added support for draft-responding to Salesforce Cases.
 - Added support for Plain.
+- Added support for user to opt-in doc improvements during conflict resolution.
 
 ## 5-22-2025
 
