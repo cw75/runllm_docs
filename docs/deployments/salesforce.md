@@ -99,10 +99,10 @@ RunLLM can help you maintain your Salesforce support platform by automatically r
     * Add these assignments:
         | Field | Value |
         |-------|-------|
-        | runllmWebhookRequest.caseId | {!$Record.Id} |
-        | runllmWebhookRequest.subject | {!$Record.Subject} |
-        | runllmWebhookRequest.description | {!$Record.Description} |
-        | runllmWebhookRequest.instanceUrl | {!$Api.Partner_Server_URL_540} |
+        | runllmWebhookRequest.caseId | `{!$Record.Id}` |
+        | runllmWebhookRequest.subject | `{!$Record.Subject}` |
+        | runllmWebhookRequest.description | `{!$Record.Description}`|
+        | runllmWebhookRequest.instanceUrl | `{!$Api.Partner_Server_URL_540}` |
     * Click Done
 
 7. **Add the HTTP Action**:

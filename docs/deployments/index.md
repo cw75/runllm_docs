@@ -10,6 +10,8 @@ Once you've created an assistant with RunLLM, you can integrate it with a variet
 * [Discord](/deployments/discord)
 * [Website](/deployments/web)
 * [Zendesk](/deployments/zendesk)
+* [Freshdesk](/deployments/freshdesk)
+* [Salesforce](/deployments/salesforce)
 
 :::info[We're working on adding more]
 
