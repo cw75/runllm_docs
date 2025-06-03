@@ -4,6 +4,24 @@ sidebar_position: 11
 
 # Release Notes
 
+## 6-3-2025
+
+### Bug Fixes
+- Fixed issues with web data source ingestion.
+- Fixed issues with the Linear data source ingestion.
+- Fixed issue where some error messages weren't rendering in the UI.
+
+## 6-2-2025
+
+### Bug Fixes
+- Fixed issues with the Salesforce and Freshdesk deployment integrations.
+- Fixed issue with new user registrations.
+
+## 5-30-2025
+
+### Improvements
+- Added support for Linear.
+
 ## 5-28-2025
 
 ### Bug Fixes
