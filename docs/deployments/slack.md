@@ -11,7 +11,7 @@ To install the RunLLM bot for Slack, follow these steps:
 2. You will be redirected to Slack and asked to install the RunLLM app in your workspace. 
 3. After installing the app, you will be redirected back to the RunLLM dashboard.
 4. Enter the team ID and the channel ID that you would like to deploy the bot to.
-5. (Optional) By default, the bot will only respond to messages when tagged. You can toggle the "Response Type" to have the bot respond to all messages in the channel.
+5. (Optional) By default, the bot will only respond to messages when tagged. You can toggle the "Response Type" to have the bot respond to all messages in the channel. You can also send a direct message to receive a response.
 6. Add the bot to the desired Slack channel, and save the config.
 
 

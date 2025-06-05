@@ -132,7 +132,7 @@ Once you hit `Save`, you will be redirected to the Notion app installation page.
 
 RunLLM can learn from your Confluence documents. To ingest Confluence documents, you will need to set:
 
-* *Confluence domain name*: The name of your Confluence workspace; this is typically the URL prefix you see for Confluence links.
+* *Confluence domain name*: The name of your Confluence workspace; this is typically the URL prefix you see for Confluence links. For example, if your URL is `acme.atlassian.net`, you should enter `acme` as the domain name.
 * *Space keys: The IDs for each of the space(s) from which you want to ingest pages.
 * *Page IDs*: The IDs of the pages you'd like to ingest.
 * *Ingest child pages*: If checked, nested pages in the Confluence pages specified above will be crawled.

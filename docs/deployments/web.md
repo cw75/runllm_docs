@@ -178,7 +178,9 @@ You can customize many aspects of the appearance and behavior of the RunLLM Widg
 
 ## Javascript API
 
-RunLLM offers a Javascript API to control the chat widget's behavior from external components. We support the following methods:
+RunLLM offers a Javascript API to control the chat widget's behavior from external components. You can use this API if you want to implement a custom button or trigger &mdash; for example, if you want to have a custom size or appearance for the button, you can implement your own button and trigger the RunLLM widget with the parameters below.
+
+We support the following methods:
 - `window.runllm.open()`: Opens the chat widget modal.
 - `window.runllm.close()`: Closes the chat widget modal.
 - `window.runllm.sendMessage(message: string)`: Opens the chat widget model, and sends a message to the widget on behalf of the user.
