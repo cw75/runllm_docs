@@ -4,6 +4,18 @@ sidebar_position: 12
 
 # Release Notes
 
+## 7-9-2025
+
+### New Features
+- Adds a Cursor deeplink on the chat widget for installing the RunLLM MCP server.
+
+
+## 6-9-2025
+
+### Bug Fixes
+- Fixed ghost chat sessions without chats appearing in the Admin UI
+
+
 ## 6-3-2025
 
 ### Bug Fixes
