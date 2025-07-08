@@ -9,6 +9,24 @@ sidebar_position: 12
 ### New Features
 - Adds a Cursor deeplink on the chat widget for installing the RunLLM MCP server.
 
+## 7-1-2025
+
+
+### New Features
+- Added a RunLLM MCP Server that connects MCP clients to RunLLM assistants
+
+### Improvements
+- Adds support for ingesting Freshdesk tickets
+
+
+## 6-10-2025
+
+### Bug Fixes
+- Fixed issue where GitHub discussions, issues, and pull requests can have variable counts
+
+### Improvements
+- Improves form description for Confluence, Jira, Intercom, and Zendesk data sources
+
 
 ## 6-9-2025
 
