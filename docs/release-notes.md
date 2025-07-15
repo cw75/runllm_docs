@@ -6,6 +6,12 @@ sidebar_position: 12
 
 ## 7-14-2025
 
+### New Features
+
+- Adds the ability to listen and respond to our Widget from an SDK workflow
+
+## 7-14-2025
+
 ### Improvements
 
 - Adds Salesforce RunLLM App integration
