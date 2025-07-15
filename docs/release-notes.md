@@ -4,18 +4,20 @@ sidebar_position: 12
 
 # Release Notes
 
+## 7-15-2025
+
+### Improvements
+
+- Fixes issues with Discord forums channels
+
 ## 7-14-2025
 
 ### New Features
 
 - Adds the ability to listen and respond to our Widget from an SDK workflow
-
-## 7-14-2025
+- Adds support for forum channels in Discord
 
 ### Improvements
-
-- Adds Salesforce RunLLM App integration
-- Adds support for Grafana tool use
 - Improves prompt injection detection sensitivity
 - Adds ability to manually trigger autodoc PR runs from documentation improvements
 
