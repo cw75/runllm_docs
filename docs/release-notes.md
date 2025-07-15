@@ -4,39 +4,55 @@ sidebar_position: 12
 
 # Release Notes
 
+## 7-14-2025
+
+### Improvements
+
+- Adds Salesforce RunLLM App integration
+- Adds support for Grafana tool use
+- Improves prompt injection detection sensitivity
+- Adds ability to manually trigger autodoc PR runs from documentation improvements
+
+### Bug Fixes
+
+- Fixes issues with Slack SDK integration
+
 ## 7-9-2025
 
 ### New Features
+
 - Adds a Cursor deeplink on the chat widget for installing the RunLLM MCP server.
 
 ## 7-1-2025
 
-
 ### New Features
+
 - Added a RunLLM MCP Server that connects MCP clients to RunLLM assistants
 
 ### Improvements
-- Adds support for ingesting Freshdesk tickets
 
+- Adds support for ingesting Freshdesk tickets
 
 ## 6-10-2025
 
 ### Bug Fixes
+
 - Fixed issue where GitHub discussions, issues, and pull requests can have variable counts
 
 ### Improvements
-- Improves form description for Confluence, Jira, Intercom, and Zendesk data sources
 
+- Improves form description for Confluence, Jira, Intercom, and Zendesk data sources
 
 ## 6-9-2025
 
 ### Bug Fixes
-- Fixed ghost chat sessions without chats appearing in the Admin UI
 
+- Fixed ghost chat sessions without chats appearing in the Admin UI
 
 ## 6-3-2025
 
 ### Bug Fixes
+
 - Fixed issues with web data source ingestion.
 - Fixed issues with the Linear data source ingestion.
 - Fixed issue where some error messages weren't rendering in the UI.
@@ -44,22 +60,26 @@ sidebar_position: 12
 ## 6-2-2025
 
 ### Bug Fixes
+
 - Fixed issues with the Salesforce and Freshdesk deployment integrations.
 - Fixed issue with new user registrations.
 
 ## 5-30-2025
 
 ### Improvements
+
 - Added support for Linear.
 
 ## 5-28-2025
 
 ### Bug Fixes
+
 - Fixed a number of issues in Freshdesk data source ingestion.
 - Fixed a number of issues that failed Autodoc PR generation.
 - Fixed a bug where we show misleading 'Suggestions Ready' information in Autodoc UI.
 
 ### Improvements
+
 - Added support for draft-responding to Salesforce Cases.
 - Added support for Plain.
 - Added support for user to opt-in doc improvements during conflict resolution.
@@ -82,13 +102,13 @@ sidebar_position: 12
 
 ### Improvements
 
--  Adds Freshdesk as a new deployment option
+- Adds Freshdesk as a new deployment option
 
 ## 5-16-2025
 
 ### Improvements
 
--  Adds support for attachments in the SDK
+- Adds support for attachments in the SDK
 
 ## 5-14-2025
 
