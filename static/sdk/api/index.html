@@ -1,0 +1,6103 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>RunLLM Python SDK</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.342714a4.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="assets/_mkdocstrings.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#agent" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="RunLLM Python SDK" class="md-header__button md-logo" aria-label="RunLLM Python SDK" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RunLLM Python SDK
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              API Reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="RunLLM Python SDK" class="md-nav__button md-logo" aria-label="RunLLM Python SDK" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    RunLLM Python SDK
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    API Reference
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    API Reference
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.answer" class="md-nav__link">
+    <span class="md-ellipsis">
+      answer
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.apply_tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      apply_tag
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.categorize" class="md-nav__link">
+    <span class="md-ellipsis">
+      categorize
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.chat" class="md-nav__link">
+    <span class="md-ellipsis">
+      chat
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.create_or_get_slack_thread" class="md-nav__link">
+    <span class="md-ellipsis">
+      create_or_get_slack_thread
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.create_zendesk_ticket" class="md-nav__link">
+    <span class="md-ellipsis">
+      create_zendesk_ticket
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.learn" class="md-nav__link">
+    <span class="md-ellipsis">
+      learn
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.listen" class="md-nav__link">
+    <span class="md-ellipsis">
+      listen
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.send_to_slack_thread" class="md-nav__link">
+    <span class="md-ellipsis">
+      send_to_slack_thread
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.send_to_zendesk_ticket" class="md-nav__link">
+    <span class="md-ellipsis">
+      send_to_zendesk_ticket
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.stream_answer" class="md-nav__link">
+    <span class="md-ellipsis">
+      stream_answer
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      tag
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#listeners" class="md-nav__link">
+    <span class="md-ellipsis">
+      Listeners
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners" class="md-nav__link">
+    <span class="md-ellipsis">
+      listeners
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.Listener" class="md-nav__link">
+    <span class="md-ellipsis">
+      Listener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.ListenerType" class="md-nav__link">
+    <span class="md-ellipsis">
+      ListenerType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.SlackChannel" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackChannel
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.SlackListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.WidgetListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      WidgetListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#surfaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      Surfaces
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface" class="md-nav__link">
+    <span class="md-ellipsis">
+      surface
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatSurface" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatSurface
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatWidget" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatWidget
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatWidgetConfig" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatWidgetConfig
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SlackThread" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackThread
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SlackThreadConfig" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackThreadConfig
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SurfaceType" class="md-nav__link">
+    <span class="md-ellipsis">
+      SurfaceType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicket" class="md-nav__link">
+    <span class="md-ellipsis">
+      ZendeskTicket
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ZendeskTicket">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicket.id" class="md-nav__link">
+    <span class="md-ellipsis">
+      id
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicket.subdomain" class="md-nav__link">
+    <span class="md-ellipsis">
+      subdomain
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicketConfig" class="md-nav__link">
+    <span class="md-ellipsis">
+      ZendeskTicketConfig
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#triggers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Triggers
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger" class="md-nav__link">
+    <span class="md-ellipsis">
+      trigger
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.Trigger" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trigger
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.AllMessages" class="md-nav__link">
+    <span class="md-ellipsis">
+      AllMessages
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.Emoji" class="md-nav__link">
+    <span class="md-ellipsis">
+      Emoji
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.Mention" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mention
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.TicketComment" class="md-nav__link">
+    <span class="md-ellipsis">
+      TicketComment
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.TriggerType" class="md-nav__link">
+    <span class="md-ellipsis">
+      TriggerType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fundamental-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fundamental Types
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.event" class="md-nav__link">
+    <span class="md-ellipsis">
+      event
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.event.Conversation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conversation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Conversation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.event.Conversation.session_id" class="md-nav__link">
+    <span class="md-ellipsis">
+      session_id
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.event.Event" class="md-nav__link">
+    <span class="md-ellipsis">
+      Event
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#message-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Message Types
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message" class="md-nav__link">
+    <span class="md-ellipsis">
+      message
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.ChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.AnswerCategory" class="md-nav__link">
+    <span class="md-ellipsis">
+      AnswerCategory
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.AssistantChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      AssistantChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.MessageType" class="md-nav__link">
+    <span class="md-ellipsis">
+      MessageType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.UserChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      UserChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buttons
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.button" class="md-nav__link">
+    <span class="md-ellipsis">
+      button
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.button.ButtonClicked" class="md-nav__link">
+    <span class="md-ellipsis">
+      ButtonClicked
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#client" class="md-nav__link">
+    <span class="md-ellipsis">
+      Client
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.client.Client" class="md-nav__link">
+    <span class="md-ellipsis">
+      Client
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.client.Client.publish" class="md-nav__link">
+    <span class="md-ellipsis">
+      publish
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.client.Client.watch" class="md-nav__link">
+    <span class="md-ellipsis">
+      watch
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decorators" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decorators
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.decorators" class="md-nav__link">
+    <span class="md-ellipsis">
+      decorators
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.decorators.entrypoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      entrypoint
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.decorators.task" class="md-nav__link">
+    <span class="md-ellipsis">
+      task
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.answer" class="md-nav__link">
+    <span class="md-ellipsis">
+      answer
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.apply_tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      apply_tag
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.categorize" class="md-nav__link">
+    <span class="md-ellipsis">
+      categorize
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.chat" class="md-nav__link">
+    <span class="md-ellipsis">
+      chat
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.create_or_get_slack_thread" class="md-nav__link">
+    <span class="md-ellipsis">
+      create_or_get_slack_thread
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.create_zendesk_ticket" class="md-nav__link">
+    <span class="md-ellipsis">
+      create_zendesk_ticket
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.learn" class="md-nav__link">
+    <span class="md-ellipsis">
+      learn
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.listen" class="md-nav__link">
+    <span class="md-ellipsis">
+      listen
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.send_to_slack_thread" class="md-nav__link">
+    <span class="md-ellipsis">
+      send_to_slack_thread
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.send_to_zendesk_ticket" class="md-nav__link">
+    <span class="md-ellipsis">
+      send_to_zendesk_ticket
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.stream_answer" class="md-nav__link">
+    <span class="md-ellipsis">
+      stream_answer
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.agent.Agent.tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      tag
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#listeners" class="md-nav__link">
+    <span class="md-ellipsis">
+      Listeners
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners" class="md-nav__link">
+    <span class="md-ellipsis">
+      listeners
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.Listener" class="md-nav__link">
+    <span class="md-ellipsis">
+      Listener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.ListenerType" class="md-nav__link">
+    <span class="md-ellipsis">
+      ListenerType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.SlackChannel" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackChannel
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.SlackListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.WidgetListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      WidgetListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#surfaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      Surfaces
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface" class="md-nav__link">
+    <span class="md-ellipsis">
+      surface
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatSurface" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatSurface
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatWidget" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatWidget
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ChatWidgetConfig" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatWidgetConfig
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SlackThread" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackThread
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SlackThreadConfig" class="md-nav__link">
+    <span class="md-ellipsis">
+      SlackThreadConfig
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SurfaceType" class="md-nav__link">
+    <span class="md-ellipsis">
+      SurfaceType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicket" class="md-nav__link">
+    <span class="md-ellipsis">
+      ZendeskTicket
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ZendeskTicket">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicket.id" class="md-nav__link">
+    <span class="md-ellipsis">
+      id
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicket.subdomain" class="md-nav__link">
+    <span class="md-ellipsis">
+      subdomain
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.ZendeskTicketConfig" class="md-nav__link">
+    <span class="md-ellipsis">
+      ZendeskTicketConfig
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#triggers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Triggers
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger" class="md-nav__link">
+    <span class="md-ellipsis">
+      trigger
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.Trigger" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trigger
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.AllMessages" class="md-nav__link">
+    <span class="md-ellipsis">
+      AllMessages
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.Emoji" class="md-nav__link">
+    <span class="md-ellipsis">
+      Emoji
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.Mention" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mention
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.TicketComment" class="md-nav__link">
+    <span class="md-ellipsis">
+      TicketComment
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.trigger.TriggerType" class="md-nav__link">
+    <span class="md-ellipsis">
+      TriggerType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fundamental-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fundamental Types
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.event" class="md-nav__link">
+    <span class="md-ellipsis">
+      event
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.event.Conversation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conversation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Conversation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.event.Conversation.session_id" class="md-nav__link">
+    <span class="md-ellipsis">
+      session_id
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.event.Event" class="md-nav__link">
+    <span class="md-ellipsis">
+      Event
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#message-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Message Types
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message" class="md-nav__link">
+    <span class="md-ellipsis">
+      message
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.ChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      ChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.AnswerCategory" class="md-nav__link">
+    <span class="md-ellipsis">
+      AnswerCategory
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.AssistantChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      AssistantChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.MessageType" class="md-nav__link">
+    <span class="md-ellipsis">
+      MessageType
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.message.UserChatMessage" class="md-nav__link">
+    <span class="md-ellipsis">
+      UserChatMessage
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buttons
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.button" class="md-nav__link">
+    <span class="md-ellipsis">
+      button
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.button.ButtonClicked" class="md-nav__link">
+    <span class="md-ellipsis">
+      ButtonClicked
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#client" class="md-nav__link">
+    <span class="md-ellipsis">
+      Client
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.client.Client" class="md-nav__link">
+    <span class="md-ellipsis">
+      Client
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.client.Client.publish" class="md-nav__link">
+    <span class="md-ellipsis">
+      publish
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.client.Client.watch" class="md-nav__link">
+    <span class="md-ellipsis">
+      watch
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decorators" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decorators
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.decorators" class="md-nav__link">
+    <span class="md-ellipsis">
+      decorators
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.decorators.entrypoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      entrypoint
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.decorators.task" class="md-nav__link">
+    <span class="md-ellipsis">
+      task
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>API Reference</h1>
+
+<h2 id="agent">Agent</h2>
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<a id="runllm.agent.Agent"></a>
+    <div class="doc doc-contents first">
+
+
+        <p>An Agent performs all the RunLLM actions in a support workflow.</p>
+<p>The Agent class provides methods to interact with various integrations like Slack and Zendesk,
+and leverages RunLLM's AI capabilities for tasks such as answering questions, summarizing content,
+learning new information, tagging conversations, and more.</p>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>The Agent is typically instantiated automatically by the RunLLM framework and passed
+to your task functions. You will never need to create instances manually.</p>
+</details>
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.answer" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">answer</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">answer</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">AssistantChatMessage</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Generates an answer to the last user question in the conversation.</p>
+<p>This method uses RunLLM's AI to generate a response to the user's most recent message.
+The response is not automatically sent to any surface - you must explicitly send it
+using methods like <code>send_to_slack_thread()</code> or <code>send_to_zendesk_ticket()</code>.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>target</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to respond to. Must have a non-null <code>new_message</code> field.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="AssistantChatMessage (runllm.bridge.message.AssistantChatMessage)" href="#runllm.bridge.message.AssistantChatMessage">AssistantChatMessage</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>An AssistantChatMessage containing the AI-generated response.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">    # Respond to a user's question in a Slack thread.
+    response = agent.answer(event.conversation)
+
+    slack_thread = agent.create_or_get_slack_thread(
+        event.conversation, &quot;T123&quot;, &quot;C456&quot;
+    )
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.apply_tag" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">apply_tag</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">apply_tag</span><span class="p">(</span><span class="n">tag</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">to</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Applies a tag to the specified conversation.</p>
+<p>This method manually adds a tag to a conversation. The tag will be
+associated with the conversation for tracking and categorization purposes.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>tag</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The tag name to apply to the conversation.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>to</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to tag.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>Tags are automatically attached to conversations in the RunLLM system. 
+You can view, search, filter, aggregate these tags in the RunLLM dashboard.
+All the tags on a conversation can also be programmatically accessed 
+through <code>conversation.tags</code>.            </p>
+</details>
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">    # Apply urgent tag
+    agent.apply_tag(&quot;urgent&quot;, event.conversation)
+
+    # Apply additional context tags
+    agent.apply_tag(&quot;escalated&quot;, event.conversation)
+    agent.apply_tag(&quot;vip-customer&quot;, event.conversation)
+
+    # Create high-priority ticket in Zendesk.
+    ticket = agent.create_zendesk_ticket(
+        event.conversation,
+        tags=[&quot;urgent&quot;, &quot;escalated&quot;],
+        title=&quot;URGENT: VIP Customer Issue&quot;
+    )
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.categorize" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">categorize</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">categorize</span><span class="p">(</span>
+    <span class="n">conversation</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">,</span>
+    <span class="n">categories</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span>
+    <span class="n">default</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">guidelines</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Categorizes a conversation by selecting the best-matching category.</p>
+<p>This method analyzes the conversation content and selects the single category
+that best represents the conversation's nature. Unlike <code>tag()</code>, this method
+selects only one category and doesn't automatically apply it as a tag.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>conversation</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to categorize.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>categories</code>
+            </td>
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Dictionary mapping category names to their descriptions.
+The AI will evaluate each category against the conversation.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>default</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The fallback category to return if no other category
+is a good match.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>guidelines</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional instructions to guide the categorization process.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The name of the category that best matches the conversation.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>This method only returns the category name - it doesn't apply it as a tag.
+Use <code>agent.apply_tag()</code> if you want to tag the conversation with the result.</p>
+</details>
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">def route_conversation(agent: Agent, event: Event) -&gt; None:
+    categories = {
+        &quot;support&quot;: &quot;Technical support questions and troubleshooting&quot;,
+        &quot;sales&quot;: &quot;Questions about products, pricing, or purchasing&quot;,
+        &quot;billing&quot;: &quot;Billing, invoicing, or payment-related inquiries&quot;,
+        &quot;feedback&quot;: &quot;Product feedback, feature requests, or complaints&quot;
+    }
+
+    category = agent.categorize(
+        event.conversation,
+        categories=categories,
+        default=&quot;general&quot;,
+        guidelines=&quot;Consider the primary intent of the customer&quot;
+    )
+
+    # Apply the category as a tag
+    agent.apply_tag(category, event.conversation)
+
+    # Route based on category
+    if category == &quot;billing&quot;:
+        # Route to billing team
+        billing_slack = agent.create_or_get_slack_thread(
+            event.conversation, &quot;T123&quot;, &quot;C_BILLING&quot;
+        )
+    elif category == &quot;support&quot;:
+        # Create support ticket
+        agent.create_zendesk_ticket(
+            event.conversation,
+            tags=[&quot;support&quot;, category]
+        )
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.chat" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">chat</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">chat</span><span class="p">(</span><span class="n">conversation</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">AssistantChatMessage</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Generates an AI response using advanced reasoning capabilities.</p>
+<p>This method leverages RunLLM's next-generation reasoning agent to provide
+more sophisticated and contextually aware responses compared to the basic
+<code>answer()</code> method. It's ideal for complex queries that require deeper analysis.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>conversation</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to generate a response for.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="AssistantChatMessage (runllm.bridge.message.AssistantChatMessage)" href="#runllm.bridge.message.AssistantChatMessage">AssistantChatMessage</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>An AssistantChatMessage containing the AI-generated response.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>This is the more powerful version of <code>answer()</code> with enhanced reasoning
+capabilities. Use this for complex scenarios requiring deeper understanding.</p>
+</details>
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">    # Use advanced reasoning for complex technical questions
+    response = agent.chat(event.conversation)
+
+    # Send to appropriate surface
+    slack_thread = agent.create_or_get_slack_thread(
+        event.conversation, &quot;T123&quot;, &quot;C456&quot;
+    )
+    agent.send_to_slack_thread(
+        response, slack_thread,
+        prefix=&quot;🤖 Advanced Analysis:&quot;
+    )
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.create_or_get_slack_thread" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">create_or_get_slack_thread</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_or_get_slack_thread</span><span class="p">(</span>
+    <span class="n">convo</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">,</span> <span class="n">team_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">channel_id</span><span class="p">:</span> <span class="nb">str</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SlackThread</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Creates or retrieves a Slack thread for the given conversation.</p>
+<p>This method ensures that each conversation session is consistently mapped to
+the same Slack thread. If a thread already exists for the session, it returns
+the existing thread; otherwise, it creates a new one.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>convo</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to associate with the Slack thread. This ensures
+the conversation will always be pinned to the same Slack thread.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>team_id</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Slack team (workspace) ID (e.g., "T0123456789").</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>channel_id</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Slack channel ID where the thread should be created
+(e.g., "C0123456789").</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="SlackThread (runllm.bridge.surface.SlackThread)" href="#runllm.bridge.surface.SlackThread">SlackThread</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A SlackThread object representing the thread for this conversation.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">@entrypoint(listeners=[widget_listener])
+def handle_question(agent: Agent, event: Event) -&gt; None:
+    # Create or get existing thread
+    slack_thread = agent.create_or_get_slack_thread(
+        event.conversation,
+        team_id=&quot;T1234567890&quot;,
+        channel_id=&quot;C0987654321&quot;
+    )
+
+    # Generate and send response
+    response = agent.answer(event.conversation)
+    agent.send_to_slack_thread(response, slack_thread)
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.create_zendesk_ticket" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">create_zendesk_ticket</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_zendesk_ticket</span><span class="p">(</span>
+    <span class="n">conversation</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">,</span>
+    <span class="n">tags</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">description</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ZendeskTicket</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Creates a Zendesk support ticket for the given conversation.</p>
+<p>This method creates a new Zendesk ticket with the conversation content,
+allowing support teams to track and manage customer issues.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>conversation</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to create a ticket for.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>tags</code>
+            </td>
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="str">str</span>] | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional list of tags to apply to the ticket for categorization.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>title</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional custom title for the ticket. If not provided, uses
+the first user message as the title.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>description</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional template for the ticket body. Use <code>{conversation}</code>
+to include the full conversation content. Defaults to </p>
+<pre><code class="language-text">Conversation:
+
+{conversation}
+</code></pre>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ZendeskTicket (runllm.bridge.surface.ZendeskTicket)" href="#runllm.bridge.surface.ZendeskTicket">ZendeskTicket</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A ZendeskTicket object representing the newly created ticket.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <p>Basic ticket creation:</p>
+<pre><code class="language-python">    ticket = agent.create_zendesk_ticket(
+        event.conversation,
+        tags=[&quot;urgent&quot;, &quot;billing&quot;],
+        title=&quot;Billing Issue - Customer Escalation&quot;
+    )
+    print(f&quot;Created ticket: {ticket.ticket_id}&quot;)
+</code></pre>
+<p>Custom description template:</p>
+<pre><code class="language-python">ticket = agent.create_zendesk_ticket(
+    event.conversation,
+    title=&quot;Technical Support Request&quot;,
+    description='Customer reported issue via chat widget: {conversation}'
+)
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.learn" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">learn</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">learn</span><span class="p">(</span><span class="n">conversation</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Instructs the Agent to learn from this conversation.</p>
+<p>The agent will learn from the new knowledge extracted from this conversation,
+provided by other users. It will not learn new conversation patterns or 
+anything behavioral.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>conversation</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to learn from.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A string representing summarizing what the agent has learned.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.listen" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">listen</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">listen</span><span class="p">(</span>
+    <span class="n">on</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">ChatSurface</span><span class="p">],</span>
+    <span class="n">handler</span><span class="p">:</span> <span class="n">TaskWrapper</span><span class="p">,</span>
+    <span class="n">triggers</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">Trigger</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Transitions to a new task and begins listening for events on specified surfaces.</p>
+<p>This is a state transition method that allows workflows to move between different
+tasks based on user interactions. The agent will stop executing the current task
+and transition to the specified handler task, which will be invoked whenever
+events occur on the monitored surfaces.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>on</code>
+            </td>
+            <td>
+                  <code><span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="ChatSurface
+
+
+  
+      module-attribute
+   (runllm.bridge.surface.ChatSurface)" href="#runllm.bridge.surface.ChatSurface">ChatSurface</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>List of chat surfaces to monitor for events. When events occur on
+these surfaces, the handler task will be invoked.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>handler</code>
+            </td>
+            <td>
+                  <code><span title="runllm.task_wrapper.TaskWrapper">TaskWrapper</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The task function (decorated with <code>@task</code>) to transition to.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>triggers</code>
+            </td>
+            <td>
+                  <code><span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>] | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional list of custom triggers for each surface. If not
+provided, default triggers will be used based on surface type.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>If you only need to passively sync a conversation between multiple surfaces,
+use <code>agent.terminate(keep_in_sync=[...])</code> instead.</p>
+</details>
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>Default triggers by surface type:</p>
+<ul>
+<li>Slack: AllMessages</li>
+<li>Zendesk: TicketComment  </li>
+<li>Chat Widget: AllMessages</li>
+</ul>
+</details>
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">@entrypoint(listeners=[widget_listener])
+def initial_handler(agent: Agent, event: Event) -&gt; None:
+    response = agent.answer(event.conversation)
+    widget = event.conversation.surface
+
+    # Create surfaces to monitor
+    slack_thread = agent.create_or_get_slack_thread(
+        event.conversation, &quot;T123&quot;, &quot;C456&quot;
+    )
+    zendesk_ticket = agent.create_zendesk_ticket(event.conversation)
+
+    # Transition to follow-up task. Control will be ceded to `follow_up_handler`.
+    agent.listen(
+        on=[slack_thread, zendesk_ticket, widget],
+        handler=follow_up_handler
+    )
+
+@task()
+def follow_up_handler(
+    agent: Agent,
+    event: Event,
+    slack_thread: SlackThread,
+    zendesk_ticket: ZendeskTicket,
+    widget: ChatWidget,
+) -&gt; None:
+    # Handle the follow-up...
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.send_to_slack_thread" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">send_to_slack_thread</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">send_to_slack_thread</span><span class="p">(</span>
+    <span class="n">message</span><span class="p">:</span> <span class="n">ChatMessage</span><span class="p">,</span>
+    <span class="n">to</span><span class="p">:</span> <span class="n">SlackThread</span><span class="p">,</span>
+    <span class="n">ephemeral</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">enable_feedback</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+    <span class="n">blocks</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">block_until_button_clicked</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ButtonClicked</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Sends a chat message to a Slack thread.</p>
+<p>This method sends messages to Slack threads with support for interactive elements
+like buttons. Messages can be ephemeral (visible only to the user) or public.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>message</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ChatMessage
+
+
+  
+      module-attribute
+   (runllm.bridge.message.ChatMessage)" href="#runllm.bridge.message.ChatMessage">ChatMessage</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The chat message to send to the Slack thread.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>to</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="SlackThread (runllm.bridge.surface.SlackThread)" href="#runllm.bridge.surface.SlackThread">SlackThread</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The target Slack thread.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>ephemeral</code>
+            </td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If True, sends as an ephemeral message visible only to the user.</p>
+              </div>
+            </td>
+            <td>
+                  <code>False</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>prefix</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional text to prepend to the message.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>enable_feedback</code>
+            </td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If True, includes feedback buttons below the message.</p>
+              </div>
+            </td>
+            <td>
+                  <code>True</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>blocks</code>
+            </td>
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]] | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Additional Slack blocks following the Slack Block Kit format,
+with RunLLM-specific button extensions for interactive elements.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>block_until_button_clicked</code>
+            </td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If True, suspends execution until a button
+is clicked, then returns the clicked button information.</p>
+              </div>
+            </td>
+            <td>
+                  <code>False</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ButtonClicked (runllm.button.ButtonClicked)" href="#runllm.button.ButtonClicked">ButtonClicked</a> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>ButtonClicked object if a button was clicked and <code>block_until_button_clicked</code>
+is True, otherwise None.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>For markdown blocks, <code>verbatim = True</code> is automatically set.</p>
+</details>
+
+<details class="example" open>
+  <summary>Example</summary>
+  <p>Basic message sending:</p>
+<pre><code class="language-python">response = agent.answer(event.conversation)
+slack_thread = agent.create_or_get_slack_thread(
+    event.conversation, &quot;T123&quot;, &quot;C456&quot;
+)
+agent.send_to_slack_thread(response, slack_thread)
+</code></pre>
+<p>Interactive buttons:</p>
+<pre><code class="language-python">blocks = [{
+    &quot;type&quot;: &quot;buttons&quot;,
+    &quot;buttons&quot;: [
+        {&quot;id&quot;: &quot;approve&quot;, &quot;style&quot;: &quot;primary&quot;, &quot;text&quot;: &quot;Approve&quot;},
+        {&quot;id&quot;: &quot;reject&quot;, &quot;style&quot;: &quot;danger&quot;, &quot;text&quot;: &quot;Reject&quot;}
+    ]
+}]
+
+button_clicked = agent.send_to_slack_thread(
+    response, slack_thread,
+    blocks=blocks,
+    block_until_button_clicked=True
+)
+
+if button_clicked.id == &quot;approve&quot;:
+    # Handle approval
+    pass
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.send_to_zendesk_ticket" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">send_to_zendesk_ticket</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">send_to_zendesk_ticket</span><span class="p">(</span>
+    <span class="n">message</span><span class="p">:</span> <span class="n">ChatMessage</span><span class="p">,</span> <span class="n">to</span><span class="p">:</span> <span class="n">ZendeskTicket</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Sends a message to an existing Zendesk ticket as a comment.</p>
+<p>This method adds a comment to a Zendesk ticket, allowing agents to provide
+updates or additional information to support representatives.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>message</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ChatMessage
+
+
+  
+      module-attribute
+   (runllm.bridge.message.ChatMessage)" href="#runllm.bridge.message.ChatMessage">ChatMessage</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The message to add as a comment to the ticket.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>to</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ZendeskTicket (runllm.bridge.surface.ZendeskTicket)" href="#runllm.bridge.surface.ZendeskTicket">ZendeskTicket</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Zendesk ticket to send the message to.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">@task()
+def update_ticket(agent: Agent, event: Event) -&gt; None:
+    # Create or get existing ticket
+    ticket = agent.create_zendesk_ticket(event.conversation)
+
+    # Generate an update message
+    update = agent.answer(event.conversation)
+
+    # Send update to the ticket
+    agent.send_to_zendesk_ticket(update, ticket)
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.stream_answer" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">stream_answer</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">stream_answer</span><span class="p">(</span><span class="n">convo</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">AssistantChatMessage</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Streams an answer directly to the conversation's surface in real-time.</p>
+<p>This method generates and streams an AI response directly to the user's interface.
+Unlike <code>answer()</code>, the response is automatically sent to the user without requiring
+additional send methods.</p>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>Only Chat Widgets and Admin consoles are supported. This method will raise
+an exception if called on other surface types.</p>
+</details>
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>convo</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to respond to. Must originate from a Chat Widget.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="AssistantChatMessage (runllm.bridge.message.AssistantChatMessage)" href="#runllm.bridge.message.AssistantChatMessage">AssistantChatMessage</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>An AssistantChatMessage that has already been streamed to the user.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">@entrypoint(listeners=[WidgetListener(...)])
+def handle_widget_question(agent: Agent, event: Event) -&gt; None:
+    # Stream response back to the chat widget.
+    response = agent.stream_answer(event.conversation)
+    print(f&quot;Streamed response: {response.content}&quot;)
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.agent.Agent.tag" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">tag</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">tag</span><span class="p">(</span>
+    <span class="n">conversation</span><span class="p">:</span> <span class="n">Conversation</span><span class="p">,</span>
+    <span class="n">options</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span>
+    <span class="n">guidelines</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Automatically applies relevant tags to a conversation using AI reasoning.</p>
+<p>This method analyzes the conversation content and applies appropriate tags
+based on the provided tag options and their descriptions. Only tags that
+aren't already applied to the conversation will be evaluated.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>conversation</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation to analyze and tag.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>options</code>
+            </td>
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Dictionary mapping tag names to their descriptions. The AI
+will evaluate each tag description against the conversation content.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>guidelines</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional instructions to guide the AI's tagging decisions.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>List of tag names that were applied to the conversation.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>Tags are automatically attached to conversations in the RunLLM system. 
+You can view, search, filter, aggregate these tags in the RunLLM dashboard.
+All the tags on a conversation can also be programmatically accessed 
+through <code>conversation.tags</code>.</p>
+</details>
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">def categorize_conversation(agent: Agent, event: Event) -&gt; None:
+    tag_options = {
+        &quot;billing&quot;: &quot;Questions about invoices, payments, or pricing&quot;,
+        &quot;technical&quot;: &quot;Technical issues, bugs, or feature requests&quot;,
+        &quot;urgent&quot;: &quot;Issues requiring immediate attention&quot;,
+        &quot;feedback&quot;: &quot;Customer feedback, suggestions, or complaints&quot;
+    }
+
+    agent.tag(
+        event.conversation,
+        options=tag_options,
+        guidelines=&quot;Focus on the primary intent of the customer's message&quot;
+    )
+    print(f&quot;Applied tags: {applied_tags}&quot;)
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="listeners">Listeners</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.bridge.listeners"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="runllm.bridge.listeners.Listener" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">Listener</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">Listener</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span><span class="n">SlackListener</span><span class="p">,</span> <span class="n">WidgetListener</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Type alias for all supported listener types.</p>
+<p>This union type represents any valid listener configuration that can be used
+with the @entrypoint decorator to define where your workflow should listen for events.</p>
+<p>This union type includes:</p>
+<ul>
+<li><code>SlackListener</code>: Listens for events in Slack channels and threads</li>
+<li><code>WidgetListener</code>: Listens for events from chat widgets embedded on web pages</li>
+</ul>
+
+    </div>
+
+</div>
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.ListenerType" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">ListenerType</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Enumerates the different types of listeners available for support workflows.</p>
+<p>Listeners define where and how your RunLLM workflow will be triggered.
+Each listener type corresponds to a different communication platform or surface.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.ListenerType.SLACK_THREAD">SLACK_THREAD</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Listens for events in Slack channels or threads.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.ListenerType.WIDGET">WIDGET</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Listens for events from chat widgets embedded on web pages.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.SlackChannel" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">SlackChannel</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a specific Slack channel that a workflow monitors.</p>
+<p>This class defines the configuration for listening to events in a specific
+Slack channel, including custom triggers that determine when the workflow
+should be activated.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.SlackChannel.channel_id">channel_id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Slack channel ID (e.g., "C0123456789").</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.SlackChannel.trigger">trigger</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.Union">Union</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>, <span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>]]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional custom trigger(s) for this specific channel.
+If not provided, the listener's default trigger will be used.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.SlackListener" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">SlackListener</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configures a workflow to listen for events in Slack.</p>
+<p>This listener enables your RunLLM workflow to respond to messages, mentions,
+and other events within Slack workspaces. You can configure it to listen to
+specific channels or all channels the bot has access to.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.SlackListener.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.listeners.ListenerType.SLACK_THREAD">SLACK_THREAD</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to SLACK_THREAD.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.SlackListener.team_id">team_id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Slack team (workspace) ID (e.g., "T0123456789").</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.SlackListener.channels">channels</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="SlackChannel (runllm.bridge.listeners.SlackChannel)" href="#runllm.bridge.listeners.SlackChannel">SlackChannel</a>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional list of specific channels to monitor. If empty,
+the listener will monitor all channels in the workspace the 
+RunLLM Slack bot has access to.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.SlackListener.default_trigger">default_trigger</span></code></td>
+            <td>
+                  <code><span title="typing.Union">Union</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>, <span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The default trigger to use for channels not explicitly
+configured in the channels list. Defaults to Mention().</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.WidgetListener" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">WidgetListener</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configures a workflow to listen for events from chat widgets.</p>
+<p>This listener enables your RunLLM workflow to respond to messages from
+chat widgets embedded on web pages. The listener is configured to monitor
+widgets on a specific domain.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.WidgetListener.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.listeners.ListenerType.WIDGET">WIDGET</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to WIDGET.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.WidgetListener.domain">domain</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The domain where the chat widget is hosted (e.g., "example.com").</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="surfaces">Surfaces</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.bridge.surface"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="runllm.bridge.surface.ChatMessage" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">ChatMessage</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">ChatMessage</span><span class="p">:</span> <span class="n">TypeAlias</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span>
+    <span class="nb">str</span><span class="p">,</span> <span class="n">AssistantChatMessage</span><span class="p">,</span> <span class="n">UserChatMessage</span>
+<span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Type alias for all supported chat message types.</p>
+<p>Represents any message that can be sent through the RunLLM system,
+including plain strings, assistant messages, and user messages.</p>
+<p>This union type includes:</p>
+<ul>
+<li><code>str</code>: Plain text messages</li>
+<li><code>AssistantChatMessage</code>: Structured messages from the AI assistant  </li>
+<li><code>UserChatMessage</code>: Structured messages from users</li>
+</ul>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="runllm.bridge.surface.ChatSurface" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">ChatSurface</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">ChatSurface</span><span class="p">:</span> <span class="n">TypeAlias</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span>
+    <span class="n">SlackThread</span><span class="p">,</span> <span class="n">ZendeskTicket</span><span class="p">,</span> <span class="n">ChatWidget</span>
+<span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Type alias for all supported chat surface types.</p>
+<p>Represents any communication surface where users can interact with
+the RunLLM assistant, including web widgets, Slack threads, and Zendesk tickets.</p>
+<p>This union type includes:</p>
+<ul>
+<li><code>SlackThread</code>: Slack channels and message threads</li>
+<li><code>ZendeskTicket</code>: Zendesk support tickets and comments</li>
+<li><code>ChatWidget</code>: Web-based chat widgets embedded on websites</li>
+</ul>
+
+    </div>
+
+</div>
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.ChatWidget" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">ChatWidget</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a chat widget surface on a web page.</p>
+<p>Chat widgets are embedded components that allow users to interact
+with the RunLLM assistant directly on websites.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ChatWidget.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.surface.SurfaceType.CHAT_WIDGET">CHAT_WIDGET</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to CHAT_WIDGET.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ChatWidget.config">config</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ChatWidgetConfig (runllm.bridge.surface.ChatWidgetConfig)" href="#runllm.bridge.surface.ChatWidgetConfig">ChatWidgetConfig</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Widget-specific configuration including conversation ID and context.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.ChatWidgetConfig" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">ChatWidgetConfig</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configuration for chat widget surfaces.</p>
+<p>Contains the configuration and context information for interactions
+happening through embedded chat widgets on web pages.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ChatWidgetConfig.convo_identifier">convo_identifier</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Unique UUID identifier for the current conversation.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ChatWidgetConfig.chat_user_id">chat_user_id</span></code></td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional identifier for the user interacting with the widget.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ChatWidgetConfig.context">context</span></code></td>
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>] | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional page context including page_title, page_content, and url.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.SlackThread" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">SlackThread</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a Slack thread surface.</p>
+<p>Slack threads are conversation threads within Slack channels where
+users can interact with the RunLLM assistant.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThread.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.surface.SurfaceType.SLACK_THREAD">SLACK_THREAD</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to SLACK_THREAD.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThread.config">config</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="SlackThreadConfig (runllm.bridge.surface.SlackThreadConfig)" href="#runllm.bridge.surface.SlackThreadConfig">SlackThreadConfig</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Slack-specific configuration including team ID, channel, and thread info.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.SlackThreadConfig" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">SlackThreadConfig</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configuration for Slack thread surfaces.</p>
+<p>Contains all the necessary information to identify and interact with
+a specific Slack thread within a channel.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThreadConfig.bot_conn_token">bot_conn_token</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The bot connection token for API access.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThreadConfig.team_id">team_id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Slack team (workspace) ID.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThreadConfig.channel">channel</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Slack channel ID where the thread exists.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThreadConfig.thread_ts">thread_ts</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The timestamp of the thread's parent message. None if
+the thread hasn't been created yet.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SlackThreadConfig.chat_ts">chat_ts</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The timestamp of a specific message to update on the next
+send operation. Gets cleared after use.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.SurfaceType" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">SurfaceType</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Enumerates the different types of communication surfaces.</p>
+<p>Each surface type represents a different platform or channel where
+users can interact with the RunLLM system.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SurfaceType.CHAT_WIDGET">CHAT_WIDGET</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Web-based chat widgets embedded on websites.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SurfaceType.SLACK_THREAD">SLACK_THREAD</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Slack channels and message threads.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.SurfaceType.ZENDESK_TICKET">ZENDESK_TICKET</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Zendesk support tickets and comments.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.ZendeskTicket" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">ZendeskTicket</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a Zendesk ticket surface.</p>
+<p>Zendesk tickets are support tickets where agents and customers
+can exchange messages and track issue resolution.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ZendeskTicket.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.surface.SurfaceType.ZENDESK_TICKET">ZENDESK_TICKET</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to ZENDESK_TICKET.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ZendeskTicket.config">config</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ZendeskTicketConfig (runllm.bridge.surface.ZendeskTicketConfig)" href="#runllm.bridge.surface.ZendeskTicketConfig">ZendeskTicketConfig</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Zendesk-specific configuration including subdomain and ticket ID.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="runllm.bridge.surface.ZendeskTicket.id" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">id</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h3>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nb">id</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Get the unique ticket identifier.</p>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Zendesk ticket ID as a string.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="runllm.bridge.surface.ZendeskTicket.subdomain" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">subdomain</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h3>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">subdomain</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Get the Zendesk subdomain.</p>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Zendesk subdomain (e.g., "company" for company.zendesk.com).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+    </div>
+
+</div>
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.surface.ZendeskTicketConfig" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">ZendeskTicketConfig</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configuration for Zendesk ticket surfaces.</p>
+<p>Contains the necessary information to identify and interact with
+a specific Zendesk support ticket.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ZendeskTicketConfig.subdomain">subdomain</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Zendesk subdomain (e.g., "company" for company.zendesk.com).</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.surface.ZendeskTicketConfig.id">id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The unique identifier of the Zendesk ticket.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="triggers">Triggers</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.bridge.trigger"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="runllm.bridge.trigger.Trigger" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">Trigger</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">Trigger</span><span class="p">:</span> <span class="n">TypeAlias</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span>
+    <span class="n">Mention</span><span class="p">,</span> <span class="n">Emoji</span><span class="p">,</span> <span class="n">AllMessages</span><span class="p">,</span> <span class="n">TicketComment</span>
+<span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Type alias for all supported trigger types.</p>
+<p>Represents any valid trigger configuration that can be used to define
+when your RunLLM workflow should be activated on different surfaces.</p>
+<p>This union type includes:</p>
+<ul>
+<li><code>Mention</code>: Triggers when the bot is mentioned in Slack.</li>
+<li><code>Emoji</code>: Triggers when a specific emoji reaction is added in Slack.  </li>
+<li><code>AllMessages</code>: Triggers on any message on the surface.</li>
+<li><code>TicketComment</code>: Triggers on any comment in Zendesk tickets.</li>
+</ul>
+
+    </div>
+
+</div>
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.trigger.AllMessages" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">AllMessages</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Triggers on any message posted to a Slack channel.</p>
+<p>This trigger activates your workflow for every message posted in the
+monitored Slack channel or thread, regardless of content or author.
+Only supported for Slack surfaces.</p>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.trigger.Emoji" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">Emoji</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Triggers when a specific emoji reaction is added to a Slack message.</p>
+<p>This trigger activates your workflow when users add a specific emoji reaction
+to messages. Only triggers on the last message in a conversation thread.
+Only supported for Slack surfaces.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.trigger.Emoji.exclude_replies">exclude_replies</span></code></td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If True, excludes emoji reactions on user replies.
+Defaults to True.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.trigger.Emoji.shortcode">shortcode</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The emoji shortcode without colons (e.g., "ticket" for ":ticket:").</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.trigger.Mention" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">Mention</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Triggers when the RunLLM bot is mentioned in a Slack message.</p>
+<p>This trigger activates your workflow whenever a user mentions the bot
+using @botname in a Slack channel or thread. Only supported for Slack surfaces.</p>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.trigger.TicketComment" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">TicketComment</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Triggers on any comment added to a Zendesk ticket.</p>
+<p>This trigger activates your workflow whenever a new comment is added
+to a Zendesk support ticket, whether from an agent or customer.
+Only supported for Zendesk surfaces.</p>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.trigger.TriggerType" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">TriggerType</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Enumerates all different triggering conditions across communication surfaces.</p>
+<p>Triggers define the specific events or conditions that will activate your
+RunLLM workflow. Different surface types support different trigger types.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.trigger.TriggerType.MENTION">MENTION</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Triggers when the bot is mentioned (Slack only).</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.trigger.TriggerType.EMOJI">EMOJI</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Triggers when a specific emoji reaction is added (Slack only).</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.trigger.TriggerType.ALL_MESSAGES">ALL_MESSAGES</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Triggers on any new message (All surfaces).</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.trigger.TriggerType.TICKET_COMMENT">TICKET_COMMENT</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Triggers on any comment in a ticket (Zendesk only).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="fundamental-types">Fundamental Types</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.bridge.event"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.event.Conversation" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">Conversation</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a conversation between users and the RunLLM agent.</p>
+<p>A Conversation contains the context and metadata for a user interaction,
+including the user's message, the surface where the conversation is taking place,
+and any tags that have been applied for categorization.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.event.Conversation.new_message">new_message</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="UserChatMessage (runllm.bridge.message.UserChatMessage)" href="#runllm.bridge.message.UserChatMessage">UserChatMessage</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The most recent message from the user that triggered this conversation.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.event.Conversation.surface">surface</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ChatSurface
+
+
+  
+      module-attribute
+   (runllm.bridge.surface.ChatSurface)" href="#runllm.bridge.surface.ChatSurface">ChatSurface</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The communication surface (Slack, Zendesk, Chat Widget) where the
+conversation is taking place.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.event.Conversation.tags">tags</span></code></td>
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A list of tags that have been applied to this conversation for
+categorization and tracking purposes.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h3 id="runllm.bridge.event.Conversation.session_id" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">session_id</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h3>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">session_id</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Get the unique session identifier for this conversation.</p>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="int">int</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The unique session identifier as an integer.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+    </div>
+
+</div>
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.event.Event" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">Event</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents an event that triggers a RunLLM support workflow or task.</p>
+<p>An Event is the primary input to your workflow functions and contains all the
+context needed to handle a user interaction. It encapsulates the conversation
+data and serves as the entry point for your workflow logic.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.event.Event.conversation">conversation</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Conversation (runllm.bridge.event.Conversation)" href="#runllm.bridge.event.Conversation">Conversation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The conversation context that triggered this event, containing
+the user's message, surface information, and conversation metadata.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>Events are automatically created by the RunLLM system when users interact
+with your configured surfaces (chat widgets, Slack, Zendesk). You don't
+need to create Event objects manually.</p>
+</details>
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="message-types">Message Types</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.bridge.message"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="runllm.bridge.message.ChatMessage" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">ChatMessage</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">ChatMessage</span><span class="p">:</span> <span class="n">TypeAlias</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span>
+    <span class="nb">str</span><span class="p">,</span> <span class="n">AssistantChatMessage</span><span class="p">,</span> <span class="n">UserChatMessage</span>
+<span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Type alias for all supported message types.</p>
+<p>Represents any message that can be processed by the RunLLM system,
+including plain strings, structured assistant messages, and user messages.</p>
+<p>This union type includes:</p>
+<ul>
+<li><code>str</code>: Simple text messages</li>
+<li><code>AssistantChatMessage</code>: Messages generated by the AI assistant with metadata</li>
+<li><code>UserChatMessage</code>: Messages from users with identifying information and attachments</li>
+</ul>
+
+    </div>
+
+</div>
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.message.AnswerCategory" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">AnswerCategory</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Categorizes the quality and relevance of agent responses.</p>
+<p>Every response generated by the RunLLM agent is automatically tagged
+with one of these categories to indicate the confidence level and
+relevance of the answer.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AnswerCategory.IRRELEVANT">IRRELEVANT</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The user's question is not relevant to the agent's capabilities.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AnswerCategory.UNANSWERED">UNANSWERED</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The agent was unable to answer due to missing information or documentation.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AnswerCategory.LOW_CONFIDENCE">LOW_CONFIDENCE</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The agent provided an answer but had significantly less confidence in its accuracy.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AnswerCategory.ANSWERED">ANSWERED</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The agent provided a confident and relevant answer.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.message.AssistantChatMessage" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">AssistantChatMessage</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a message generated by the RunLLM assistant.</p>
+<p>Contains the assistant's response along with metadata about the
+quality and confidence level of the answer.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AssistantChatMessage.text">text</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The actual content of the assistant's message.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AssistantChatMessage.chat_id">chat_id</span></code></td>
+            <td>
+                  <code><span title="int">int</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Unique identifier for this message.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.AssistantChatMessage.category">category</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="AnswerCategory (runllm.bridge.message.AnswerCategory)" href="#runllm.bridge.message.AnswerCategory">AnswerCategory</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The quality category of the response (answered, unanswered, etc.).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.message.MessageType" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">MessageType</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Enumerates the different types of messages in a conversation.</p>
+<p>Distinguishes between messages sent by the AI assistant and those
+sent by human users.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.MessageType.ASSISTANT">ASSISTANT</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Messages generated by the RunLLM assistant.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.MessageType.USER">USER</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Messages sent by human users.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.message.UserChatMessage" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">UserChatMessage</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a message sent by a user to the RunLLM assistant.</p>
+<p>Contains the user's message content along with identifying information
+and any file attachments.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.UserChatMessage.text">text</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The actual content of the user's message.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.UserChatMessage.chat_id">chat_id</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional unique identifier for this message.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.UserChatMessage.user_identifier">user_identifier</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Platform-specific user identifier. Format varies by source:
+- Chat widget: Client-generated UUID
+- Slack: <channel_id>:<user_id>
+- Discord: Discord user ID</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.message.UserChatMessage.attachments">attachments</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional list of file attachments included with the message.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="buttons">Buttons</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.button"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.button.ButtonClicked" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">ButtonClicked</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents the result of a user clicking an interactive button.</p>
+<p>This class is returned when a user clicks on interactive buttons that were
+sent via Slack blocks. It contains information about which button was clicked,
+allowing your workflow to respond appropriately to user interactions.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.button.ButtonClicked.id">id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The unique identifier of the button that was clicked. This corresponds
+to the "id" field specified when creating the button in Slack blocks.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <p>Using interactive buttons with send_to_slack_thread():</p>
+<pre><code class="language-python">    # Define interactive buttons
+    approval_blocks = [{
+        &quot;type&quot;: &quot;buttons&quot;,
+        &quot;buttons&quot;: [
+            {
+                &quot;id&quot;: &quot;approve&quot;,
+                &quot;style&quot;: &quot;primary&quot;, 
+                &quot;text&quot;: &quot;✅ Approve&quot;
+            },
+            {
+                &quot;id&quot;: &quot;reject&quot;,
+                &quot;style&quot;: &quot;danger&quot;,
+                &quot;text&quot;: &quot;❌ Reject&quot;
+            },
+        ]
+    }]
+
+    # Send message with buttons and wait for user interaction
+    button_clicked = agent.send_to_slack_thread(
+        response,
+        slack_thread,
+        blocks=approval_blocks,
+        block_until_button_clicked=True
+    )
+
+    # Handle user's choice
+    if button_clicked.id == &quot;approve&quot;:
+        # Process approval
+        agent.send_to_slack_thread(
+            &quot;Request approved! Processing now...&quot;,
+            slack_thread
+        )
+    elif button_clicked.id == &quot;reject&quot;:
+        # Handle rejection
+        agent.send_to_slack_thread(
+            &quot;Request rejected. Please provide feedback.&quot;,
+            slack_thread
+        )
+</code></pre>
+</details>
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="client">Client</h2>
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<a id="runllm.client.Client"></a>
+    <div class="doc doc-contents first">
+
+
+        <p>Client for publishing and managing RunLLM workflows.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.client.Client.server_address">server_address</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The optional URL of the RunLLM server to connect to.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.client.Client.api_key">api_key</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Your API key, for authentication with the RunLLM service.
+You can also set it as the <code>RUNLLM_API_KEY</code> environment variable instead.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">from runllm import Client
+from runllm.decorators import entrypoint
+from runllm.bridge.listeners import WidgetListener
+
+# Initialize client
+client = Client(api_key=&quot;your-api-key&quot;)
+
+# Define workflow
+@entrypoint(listeners=[WidgetListener(domain=&quot;example.com&quot;)])
+def my_workflow(agent: Agent, event: Event) -&gt; None:
+    response = agent.answer(event.conversation)
+    agent.stream_answer(event.conversation)
+
+# Publish workflow
+client.publish(&quot;customer_support&quot;, my_workflow)
+
+# Wait for the workflow to finish deploying.
+client.watch(&quot;customer_support&quot;)
+</code></pre>
+</details>
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.client.Client.publish" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">publish</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">publish</span><span class="p">(</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">entrypoint</span><span class="p">:</span> <span class="n">EntrypointWrapper</span><span class="p">,</span>
+    <span class="n">tasks</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">TaskWrapper</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Publishes a workflow to the RunLLM service.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A unique name for the workflow. This identifies your workflow
+in the RunLLM dashboard and logs.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>entrypoint</code>
+            </td>
+            <td>
+                  <code><span title="runllm.decorators.EntrypointWrapper">EntrypointWrapper</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The main entry point function decorated with @entrypoint.
+This function will be called when events occur on the configured surfaces.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>tasks</code>
+            </td>
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="runllm.task_wrapper.TaskWrapper">TaskWrapper</span>] | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional list of task functions decorated with @task that can be
+transitioned to from the entrypoint or other tasks. Include all tasks
+that your workflow might transition to using agent.listen().</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.client.Client.watch" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">watch</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">watch</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Waits for the workflow to be fully deployed.</p>
+<p>Prints a progress indicator while the workflow is deploying.
+When the workflow is ready, the function will return.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The name of the workflow to monitor, as specified in publish().</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+</div><h2 id="decorators">Decorators</h2>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="runllm.decorators"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.decorators.entrypoint" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">entrypoint</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">entrypoint</span><span class="p">(</span>
+    <span class="o">*</span><span class="p">,</span> <span class="n">listeners</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">Listener</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">EntrypointFunction</span><span class="p">],</span> <span class="n">EntrypointWrapper</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Decorator to mark a function as the entry point for a RunLLM workflow.</p>
+<p>The entrypoint decorator defines the starting point of your RunLLM support workflow.
+It specifies which listeners (Slack, Chat Widget, etc.) will trigger this function
+and configures how the workflow should respond to user interactions.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>listeners</code>
+            </td>
+            <td>
+                  <code><span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="Listener
+
+
+  
+      module-attribute
+   (runllm.bridge.listeners.Listener)" href="#runllm.bridge.listeners.Listener">Listener</a>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>List of listener configurations that define where and how
+this workflow should be triggered. Can include SlackListener,
+WidgetListener, or other supported listener types.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional custom name for this entrypoint. If not provided,
+uses the decorated function's name.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.Callable">Callable</span>[[<span title="runllm.decorators.EntrypointFunction">EntrypointFunction</span>], <span title="runllm.decorators.EntrypointWrapper">EntrypointWrapper</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A decorator function that wraps the entrypoint function with
+RunLLM-specific configuration.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">@entrypoint(
+    listeners=[
+        WidgetListener(domain=&quot;example.com&quot;),
+        SlackListener(team_id=&quot;T123456789&quot;)
+    ],
+    name=&quot;customer_support&quot;
+)
+def handle_customer_support(agent: Agent, event: Event) -&gt; None:
+    conversation = event.conversation
+
+    # Handle the customer support conversation here.
+    ...
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="runllm.decorators.task" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">task</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">task</span><span class="p">(</span>
+    <span class="o">*</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">TaskFunction</span><span class="p">],</span> <span class="n">TaskWrapper</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Decorator to mark a function as a task within a RunLLM workflow.</p>
+<p>Tasks are functions that can be transitioned to from entrypoints or other tasks
+using the agent.listen() method. They handle specific parts of your workflow
+and can be reused across different conversation flows. Once a workflow has transitioned
+to a task, it will become the handler for all new events.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span> | None</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional custom name for this task. If not provided,
+uses the decorated function's name.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.Callable">Callable</span>[[<span title="runllm.task_wrapper.TaskFunction">TaskFunction</span>], <span title="runllm.task_wrapper.TaskWrapper">TaskWrapper</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A decorator function that wraps the task function with
+RunLLM-specific configuration.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="example" open>
+  <summary>Example</summary>
+  <pre><code class="language-python">@task()
+def bidirectional_sync(
+    agent: Agent,
+    event: Event,
+    chat_widget: ChatWidget,
+    slack_thread: SlackThread,
+):
+    # Sync messages between Slack and the Widget.
+    if isinstance(event.conversation.surface, SlackThread):
+        agent.send_to_zendesk_ticket(
+            event.conversation.new_message,
+            to=zendesk_ticket,
+        )
+    else:
+        response = agent.answer(event.conversation)
+        agent.send_to_slack_thread(response, to=slack_thread)
+
+@entrypoint(listeners=[WidgetListener(domain=&quot;example.com&quot;)])
+def handle_widget_chat(agent: Agent, event: Event) -&gt; None:
+    chat_widget = event.conversation.surface
+    ...
+
+    # Listen for new messages on the Widget and Slack.
+    agent.listen([chat_widget, slack_thread], bidirectional_sync)
+</code></pre>
+</details>
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": ".", "features": [], "search": "assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+    
+  </body>
+</html>
