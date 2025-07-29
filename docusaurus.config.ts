@@ -79,7 +79,7 @@ const config: Config = {
           label: "Log In",
           position: 'right',
           className: 'button button--secondary'
-        }
+        },
       ],
     },
     footer: {
