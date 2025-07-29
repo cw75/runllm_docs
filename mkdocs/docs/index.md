@@ -2,6 +2,9 @@
 
 ::: runllm.agent.Agent
 
+## Core
+::: runllm.bridge.event
+
 ## Listeners
 
 ::: runllm.bridge.listeners
@@ -12,8 +15,6 @@
 ## Triggers
 ::: runllm.bridge.trigger
 
-## Fundamental Types
-::: runllm.bridge.event
 
 ## Message Types
 ::: runllm.bridge.message
