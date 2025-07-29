@@ -523,6 +523,33 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.AdminConsoleListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      AdminConsoleListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.DiscordChannel" class="md-nav__link">
+    <span class="md-ellipsis">
+      DiscordChannel
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.DiscordListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      DiscordListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#runllm.bridge.listeners.ListenerType" class="md-nav__link">
     <span class="md-ellipsis">
       ListenerType
@@ -1263,6 +1290,33 @@
   <a href="#runllm.bridge.listeners.Listener" class="md-nav__link">
     <span class="md-ellipsis">
       Listener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.AdminConsoleListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      AdminConsoleListener
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.DiscordChannel" class="md-nav__link">
+    <span class="md-ellipsis">
+      DiscordChannel
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#runllm.bridge.listeners.DiscordListener" class="md-nav__link">
+    <span class="md-ellipsis">
+      DiscordListener
     </span>
   </a>
   
@@ -4350,7 +4404,12 @@ need to create Event objects manually.</p>
   </span>
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">Listener</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span><span class="n">SlackListener</span><span class="p">,</span> <span class="n">WidgetListener</span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">Listener</span> <span class="o">=</span> <span class="n">Union</span><span class="p">[</span>
+    <span class="n">SlackListener</span><span class="p">,</span>
+    <span class="n">WidgetListener</span><span class="p">,</span>
+    <span class="n">DiscordListener</span><span class="p">,</span>
+    <span class="n">AdminConsoleListener</span><span class="p">,</span>
+<span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4362,12 +4421,307 @@ with the @entrypoint decorator to define where your workflow should listen for e
 <ul>
 <li><code>SlackListener</code>: Listens for events in Slack channels and threads</li>
 <li><code>WidgetListener</code>: Listens for events from chat widgets embedded on web pages</li>
+<li><code>DiscordListener</code>: Listens for events in Discord channels and threads</li>
+<li><code>AdminConsoleListener</code>: Listens for events from the RunLLM admin console</li>
 </ul>
 
     </div>
 
 </div>
 
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.AdminConsoleListener" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">AdminConsoleListener</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configures a workflow to listen for events from the RunLLM admin console.</p>
+<p>This listener enables your RunLLM workflow to respond to interactions and
+events originating from the RunLLM admin console interface, allowing for
+administrative workflows and monitoring.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.AdminConsoleListener.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.listeners.ListenerType.ADMIN_CONSOLE">ADMIN_CONSOLE</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to ADMIN_CONSOLE.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.AdminConsoleListener.agent_id">agent_id</span></code></td>
+            <td>
+                  <code><span title="int">int</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The agent ID in the RunLLM dashboard. You can find this by looking
+at the URL of the agent's overview page. For example, if the agent's ID is 123,
+the URL will be: https://app.runllm.com/agent/123/overview</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.DiscordChannel" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">DiscordChannel</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Represents a specific Discord channel that a workflow monitors.</p>
+<p>This class defines the configuration for listening to events in a specific
+Discord channel, including custom triggers that determine when the workflow
+should be activated.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.DiscordChannel.channel_id">channel_id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Discord channel ID (e.g., "123456789012345678").</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.DiscordChannel.trigger">trigger</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.Union">Union</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>, <span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>]]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional custom trigger(s) for this specific channel.
+If not provided, the listener's default trigger will be used.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="runllm.bridge.listeners.DiscordListener" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">DiscordListener</span>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+
+        <p>Configures a workflow to listen for events in Discord.</p>
+<p>This listener enables your RunLLM workflow to respond to messages, mentions,
+and other events within Discord servers. You can configure it to listen to
+specific channels or all channels the bot has access to.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.DiscordListener.type">type</span></code></td>
+            <td>
+                  <code><span title="typing.Literal">Literal</span>[<span title="runllm.bridge.listeners.ListenerType.DISCORD_THREAD">DISCORD_THREAD</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Always set to DISCORD_THREAD.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.DiscordListener.guild_id">guild_id</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The Discord guild (server) ID (e.g., "123456789012345678").</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.DiscordListener.channels">channels</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="DiscordChannel (runllm.bridge.listeners.DiscordChannel)" href="#runllm.bridge.listeners.DiscordChannel">DiscordChannel</a>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional list of specific channels to monitor. If empty,
+the listener will monitor all channels the RunLLM bot has access to.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.DiscordListener.default_trigger">default_trigger</span></code></td>
+            <td>
+                  <code><span title="typing.Union">Union</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>, <span title="typing.List">List</span>[<a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The default trigger to use for channels not explicitly
+configured in the channels list. Defaults to Mention().</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+  <div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
 
 <div class="doc doc-object doc-class">
 
@@ -4415,6 +4769,26 @@ Each listener type corresponds to a different communication platform or surface.
             <td>
               <div class="doc-md-description">
                 <p>Listens for events from chat widgets embedded on web pages.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.ListenerType.DISCORD_THREAD">DISCORD_THREAD</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Listens for events in Discord channels or threads.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.listeners.ListenerType.ADMIN_CONSOLE">ADMIN_CONSOLE</span></code></td>
+            <td>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Listens for events from the RunLLM admin console.</p>
               </div>
             </td>
           </tr>
