@@ -4,7 +4,7 @@ sidebar_position: 5
 
 # Python SDK
 
-:::danger[The RunLLM Support Agent SDK is currently in private beta.]
+:::info[The RunLLM Support Agent SDK is currently in private beta.]
 
 Please reach out to us at support@runllm.com if you're interested in deploying with us.
 :::
@@ -30,7 +30,7 @@ With the SDK, you can fully customize your support workflows without rewriting c
 
 
 ### Installation
-:::danger[Not available publicly, but coming soon!]
+:::info[Not available publicly, but coming soon!]
 :::
 
 Install the official RunLLM Python SDK:
