@@ -4,10 +4,7 @@ sidebar_position: 6
 
 # Instant Learning
 
-:::info[Instant learning is currently supported only on Slack]
-
-We're working on adding support for Instant Learning to our our [deployment](/deployments) options. If you're interested in learning more, please [reach out](mailto:vikram@runllm.com).
-
+:::info[Instant learning is currently supported on Slack and Admin Console]
 :::
 
 As powerful as LLMs can be, they can also get things wrong &mdash; sometimes just by random chance, and sometimes because they've been given incomplete information. 

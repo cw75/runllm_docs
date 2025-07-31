@@ -2,9 +2,9 @@
 sidebar_position: 4
 ---
 
-# Recipes
+# Use Cases
 
-The following is a curated collection of potential use cases illustrating what else can be done with the SDK.
+The following examples are practical use cases that highlight common patterns supported by the SDK.
 
 :::tip
 
@@ -12,3 +12,4 @@ Click the <strong>"Ask AI"</strong> button in the <em>bottom right corner</em> o
 and ask our AI agent to validate your use case (and write the code for you)!
 
 :::
+

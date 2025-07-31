@@ -682,6 +682,21 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="SlackThread">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SlackThread.link" class="md-nav__link">
+    <span class="md-ellipsis">
+      link
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1455,6 +1470,21 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="SlackThread">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runllm.bridge.surface.SlackThread.link" class="md-nav__link">
+    <span class="md-ellipsis">
+      link
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2006,6 +2036,7 @@ through <code>conversation.tags</code>.            </p>
     <span class="n">categories</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span>
     <span class="n">default</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
     <span class="n">guidelines</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">apply_as_tag</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
 </code></pre></div>
 
@@ -2092,6 +2123,26 @@ is a good match.</p>
             </td>
             <td>
                   <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>apply_as_tag</code>
+            </td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Whether to apply the category as a tag. This also "pins"
+this group of categories to this conversation, such that only one
+can be applied on this conversation at a time. This is useful for
+triaging, for example, as priorities change over the course of the 
+conversation.</p>
+              </div>
+            </td>
+            <td>
+                  <code>False</code>
             </td>
           </tr>
       </tbody>
@@ -3304,7 +3355,7 @@ def follow_up_handler(
 
 </h2>
 <div class="doc-signature highlight"><pre><span></span><code><span class="nf">send_to_slack_thread</span><span class="p">(</span>
-    <span class="n">message</span><span class="p">:</span> <span class="n">ChatSurface</span><span class="p">,</span>
+    <span class="n">message</span><span class="p">:</span> <span class="n">ChatMessage</span><span class="p">,</span>
     <span class="n">to</span><span class="p">:</span> <span class="n">SlackThread</span><span class="p">,</span>
     <span class="n">ephemeral</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
     <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
@@ -3337,12 +3388,12 @@ like buttons. Messages can be ephemeral (visible only to the user) or public.</p
                 <code>message</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="ChatSurface
+                  <code><a class="autorefs autorefs-internal" title="ChatMessage
 
 
   
       module-attribute
-   (runllm.bridge.surface.ChatSurface)" href="#runllm.bridge.surface.ChatSurface">ChatSurface</a></code>
+   (runllm.bridge.message.ChatMessage)" href="#runllm.bridge.message.ChatMessage">ChatMessage</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -4318,6 +4369,22 @@ data and serves as the entry point for your workflow logic.</p>
               <div class="doc-md-description">
                 <p>The conversation context that triggered this event, containing
 the user's message, surface information, and conversation metadata.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="runllm.bridge.event.Event.trigger">trigger</span></code></td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="Trigger
+
+
+  
+      module-attribute
+   (runllm.bridge.trigger.Trigger)" href="#runllm.bridge.trigger.Trigger">Trigger</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The trigger on the listener that caused this event to occur.</p>
               </div>
             </td>
           </tr>
@@ -5794,6 +5861,26 @@ users can interact with the RunLLM assistant.</p>
 
 
 
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="runllm.bridge.surface.SlackThread.link" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">link</span>
+
+
+</h3>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">link</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Gets the link to the thread.</p>
+
+
+    </div>
+
+</div>
 
 
 
