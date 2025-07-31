@@ -4,6 +4,12 @@ sidebar_position: 13
 
 # Release Notes
 
+## 7-31-2025
+
+### Improvements
+
+- Brings back the usage meter on the UI
+
 ## 7-15-2025
 
 ### Improvements
