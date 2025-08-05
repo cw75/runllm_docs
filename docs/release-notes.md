@@ -4,6 +4,13 @@ sidebar_position: 13
 
 # Release Notes
 
+## 8-5-2025
+
+### Improvements
+
+- Improves the design for the chat widget 
+- Fixes the UI bugs 
+
 ## 7-31-2025
 
 ### Improvements
