@@ -4,6 +4,18 @@ sidebar_position: 13
 
 # Release Notes
 
+## 8-8-2025
+
+### Bug Fixes
+- Bring back chat sharing and chat export in new UI.
+- Fixed 'last updated' timestamp for certain types of data sources.
+
+### Improvements
+- Supports xml crawling in non recursive mode.
+- Treats need-human-support as a reaction to conversation.
+- Improved UI performance on loading data sources.
+- Track 'closs issue' as upvote.
+
 ## 8-5-2025
 
 ### Improvements
