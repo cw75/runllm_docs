@@ -4,6 +4,15 @@ sidebar_position: 13
 
 # Release Notes
 
+## 8-13-2025
+
+### Bug Fixes
+- Fixes markdown in Zendesk responses
+
+### Improvements
+- Makes instant response emoji configurable on the deployment
+- Discord data loaders can now be filtered by user role
+
 ## 8-8-2025
 
 ### Bug Fixes
