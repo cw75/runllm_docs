@@ -4,6 +4,16 @@ sidebar_position: 13
 
 # Release Notes
 
+## 8-14-2025
+
+### Bug Fixes
+- Fixed redirect for brand-new users' login flow.
+
+### Improvements
+- Added support for finding conversations by Zendesk ticket IDs.
+- Added support for toggling agent config to enable voting chats in conversation review mode.
+- Improved UI's design consistency.
+
 ## 8-13-2025
 
 ### Bug Fixes
