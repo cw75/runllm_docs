@@ -4,6 +4,11 @@ sidebar_position: 13
 
 # Release Notes
 
+## 8-18-2025
+
+### Improvements
+- Added the ability for users to filter Discord data by trusted Role IDs.
+
 ## 8-14-2025
 
 ### Bug Fixes
