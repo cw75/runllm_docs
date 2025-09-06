@@ -4,6 +4,13 @@ sidebar_position: 13
 
 # Release Notes
 
+## 9-5-2025
+
+### Improvements
+- Enhanced citation for PDFs.
+- Added support for feedbacks and instant learning in Zendesk app.
+- Improved Zendesk app UI.
+
 ## 8-18-2025
 
 ### Improvements
