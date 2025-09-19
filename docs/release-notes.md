@@ -4,9 +4,14 @@ sidebar_position: 13
 
 # Release Notes
 
+## 9-18-2025
+
+- Fix search-widget search input docs hijack the chat-input.
+
 ## 9-5-2025
 
 ### Improvements
+
 - Enhanced citation for PDFs.
 - Added support for feedbacks and instant learning in Zendesk app.
 - Improved Zendesk app UI.
@@ -14,14 +19,17 @@ sidebar_position: 13
 ## 8-18-2025
 
 ### Improvements
+
 - Added the ability for users to filter Discord data by trusted Role IDs.
 
 ## 8-14-2025
 
 ### Bug Fixes
+
 - Fixed redirect for brand-new users' login flow.
 
 ### Improvements
+
 - Added support for finding conversations by Zendesk ticket IDs.
 - Added support for toggling agent config to enable voting chats in conversation review mode.
 - Improved UI's design consistency.
@@ -29,19 +37,23 @@ sidebar_position: 13
 ## 8-13-2025
 
 ### Bug Fixes
+
 - Fixes markdown in Zendesk responses
 
 ### Improvements
+
 - Makes instant response emoji configurable on the deployment
 - Discord data loaders can now be filtered by user role
 
 ## 8-8-2025
 
 ### Bug Fixes
+
 - Bring back chat sharing and chat export in new UI.
 - Fixed 'last updated' timestamp for certain types of data sources.
 
 ### Improvements
+
 - Supports xml crawling in non recursive mode.
 - Treats need-human-support as a reaction to conversation.
 - Improved UI performance on loading data sources.
@@ -51,8 +63,8 @@ sidebar_position: 13
 
 ### Improvements
 
-- Improves the design for the chat widget 
-- Fixes the UI bugs 
+- Improves the design for the chat widget
+- Fixes the UI bugs
 
 ## 7-31-2025
 
@@ -74,6 +86,7 @@ sidebar_position: 13
 - Adds support for forum channels in Discord
 
 ### Improvements
+
 - Improves prompt injection detection sensitivity
 - Adds ability to manually trigger autodoc PR runs from documentation improvements
 
