@@ -6,6 +6,10 @@ sidebar_position: 13
 
 ## 9-22-2025
 
+- Fix the keystroke issue.
+
+## 9-22-2025
+
 - Add changes to dark/light mode logic, made light the default mode.
 - Allow domain whitelist to proceed if previously already allowed.
 - Allow ZD escalation even if previously clicked resolve issue.
