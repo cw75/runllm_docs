@@ -4,6 +4,12 @@ sidebar_position: 13
 
 # Release Notes
 
+## 9-22-2025
+
+- Add changes to dark/light mode logic, made light the default mode.
+- Allow domain whitelist to proceed if previously already allowed.
+- Allow ZD escalation even if previously clicked resolve issue.
+
 ## 9-18-2025
 
 - Fix search-widget search input docs hijack the chat-input.
