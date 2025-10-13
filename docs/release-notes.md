@@ -4,6 +4,9 @@ sidebar_position: 13
 
 # Release Notes
 
+## Oct-10-2025
+- Added support for creating Zendesk ticket from chat widget.
+
 ## 9-22-2025
 
 - Fix the keystroke issue.

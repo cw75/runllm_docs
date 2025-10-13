@@ -184,3 +184,88 @@ We support the following methods:
 - `window.runllm.open()`: Opens the chat widget modal.
 - `window.runllm.close()`: Closes the chat widget modal.
 - `window.runllm.sendMessage(message: string)`: Opens the chat widget model, and sends a message to the widget on behalf of the user.
+
+## Zendesk Tickets
+
+RunLLM supports creating Zendesk tickets within the chat widget using the ask-a-person button. To enable this feature, you need to configure your Zendesk credentials as a deployment, and specify the ticket and form information as a part of chat widget parameters.
+
+### Configure Zendesk Credentials
+You can configure your Zendesk Credentials by registering a new deployment for your agent, at https://app.runllm.com/agent/<agent_id>/deployments/register/zendesk_api. Please note that this needs to be the **Zendesk API** deployment, not **Zendesk**.
+
+### Configure Chat Widget Parameters
+Once you configured the zendesk credentials, you can enable ticket creation in chat widget by providing the ticket form config. This is a json object that allows you to specify various ticket creation form fields:
+```typescript
+export type ZendeskTicketFormConfig = {
+  // Your Zendesk Domain
+  zendesk_domain: string;
+  // Whether to obtain user's email from browser storage
+  // `"email": "auto"` will only show ticket creation button for logged-in users.
+  email: "auto" | "form";
+  // tags
+  tags?: ZendeskTicketFormField<string[]>; 
+  // priority
+  priority?: ZendeskTicketFormField<string>; 
+  // Other custom fields
+  custom_fields?: ZendeskCustomField<string | string[]>[]; 
+};
+
+export type ZendeskTicketFormField<T> = {
+  // A list of values that doesn't require user configuration
+  fixed?: T;
+  // Or, values require user to configure, so that we expose a form field
+  custom?: {
+    type: "text" | "select";
+    // Name and descriptions displayed to user
+    name: string;
+    description?: string | undefined;
+    options?: { label: string; value: string }[] | undefined;
+    placeholder?: string | undefined;
+    required?: boolean | undefined;
+  } | undefined;
+};
+
+// For custom fields, we need to additionally include the integer, Zendesk field ID.
+export type ZendeskCustomField<T> = ZendeskTicketFormField<T> & {
+  custom_field_id: number;
+};
+```
+The following is an example config:
+```json
+{
+    "zendesk_domain": "runllmsupport",
+    "email": "auto",
+    "tags": {
+        "fixed": [
+            "support"
+        ]
+    },
+    "custom_fields": [
+        {
+            "custom_field_id": <id>,
+            "custom": {
+                "name": "Severity",
+                "type": "select",
+                "description": "Select the severity of the issue",
+                "options": [
+                    {
+                        "label": "Sev1",
+                        "value": "sev1"
+                    },
+                    {
+                        "label": "Sev2",
+                        "value": "sev2"
+                    },
+                    {
+                        "label": "Sev3",
+                        "value": "sev3"
+                    }
+                ],
+                "required": true
+            }
+        }
+    ]
+}
+```
+
+### Write User Information to Browser Storage
+RunLLM allows you to automatically fetch logged-in user's email as a part of Zendesk ticket creation process. This can be done by setting the browser local storage with key `runllm-user-context` and the following JSON string: `{"user":{"email":<email>}}`.
