@@ -190,7 +190,7 @@ We support the following methods:
 RunLLM supports creating Zendesk tickets within the chat widget using the ask-a-person button. To enable this feature, you need to configure your Zendesk credentials as a deployment, and specify the ticket and form information as a part of chat widget parameters.
 
 ### Configure Zendesk Credentials
-You can configure your Zendesk Credentials by registering a new deployment for your agent, at https://app.runllm.com/agent/<agent_id>/deployments/register/zendesk_api. Please note that this needs to be the **Zendesk API** deployment, not **Zendesk**.
+You can configure your Zendesk Credentials by registering a new deployment for your agent, at https://app.runllm.com/agent/agent_id/deployments/register/zendesk_api. Please note that this needs to be the **Zendesk API** deployment, not **Zendesk**.
 
 ### Configure Chat Widget Parameters
 Once you configured the zendesk credentials, you can enable ticket creation in chat widget by providing the ticket form config. This is a json object that allows you to specify various ticket creation form fields:
