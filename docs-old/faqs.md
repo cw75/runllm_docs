@@ -1,5 +1,5 @@
 ---
-sidebar_position: 12
+sidebar_position: 11
 ---
 
 # Frequently Asked Questions
@@ -30,4 +30,3 @@ If your issue persists after following these steps, please reach out to us at su
 ### What languages does RunLLM support?
 
 Most common languages that are available on the internet! The final answer generation is done by a general-purpose LLM, and it will respond in the language of the original question. If you have a specific question about language support, please feel free to reach out!
-
