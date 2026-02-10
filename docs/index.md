@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+description: "RunLLM is the AI SRE that plays offense. Advanced AI agents trained on your product, infrastructure, and workflows to reduce engineering toil and improve MTTD, MTTR, and uptime."
 ---
 
 # RunLLM Overview
