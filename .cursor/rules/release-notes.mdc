@@ -1,0 +1,57 @@
+---
+description: How to add new release notes to docs/release-notes.md
+globs: docs/release-notes.md
+alwaysApply: false
+---
+
+# Adding Release Notes
+
+When the user provides release note content to add, insert it into `docs/release-notes.md` as follows.
+
+## Placement
+
+- Add the new release section **at the top** of the content, immediately after the main "# Release Notes" heading and any static note (e.g. the prior-notes contact line).
+- Newest releases stay at the top; do not append at the bottom.
+
+## Format
+
+1. **Date heading**: Use `## MMM-DD-YYYY` (e.g. `## Feb-10-2026`) to match existing style.
+2. **Optional sections** (use when the user provides them):
+   - `### New Features`
+   - `### Enhancements`
+   - `### Bug Fixes`
+   - `### Misc` (for "Bug fixes and performance improvements" or similar)
+3. **Bullets**: Use `- ` for each item under a section; use a blank line between sections.
+
+## Example
+
+User provides:
+```
+February 10, 2026
+New Features
+- On-Premises JIRA Support — ...
+Enhancements
+- Feedback Persistence — ...
+Misc: Bug fixes and performance improvements.
+```
+
+Insert as:
+```markdown
+## Feb-10-2026
+
+### New Features
+
+- On-Premises JIRA Support — Deploy and integrate with self-hosted JIRA instances...
+
+### Enhancements
+
+- Feedback Persistence — User feedback is now saved to the database...
+
+### Misc
+
+- Bug fixes and performance improvements.
+```
+
+## Prior release notes
+
+Keep the existing line after the main heading: for release notes prior to today, contact [vikram@runllm.com](mailto:vikram@runllm.com).
