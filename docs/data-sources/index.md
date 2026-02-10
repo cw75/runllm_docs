@@ -26,14 +26,24 @@ RunLLM supports the following data sources:
 * [YouTube videos](#youtube-videos)
 * [Discourse forums](#discourse-forums)
 * [File uploads](#file-uploads)
+* [Amazon CloudWatch](#amazon-cloudwatch)
+* [Amazon S3](#amazon-s3)
+* [Datadog](#datadog)
+* [Google Cloud Logging](#google-cloud-logging)
+* [Google Docs](#google-docs)
+* [Grafana](#grafana)
+* [Linear](#linear)
+* [New Relic](#new-relic)
+* [Opsgenie](#opsgenie)
+* [PagerDuty](#pagerduty)
+* [SQL](#sql)
+* [Splunk](#splunk)
 
 :::info[We're always adding new data sources]
 
 If you find that something you'd like to see is missing, please don't hesitate to [reach out](mailto:vikram@runllm.com). Here are some of the data sources we're currently working on adding:
 
-* Linear issues
 * Salesforce tickets
-* Google Docs
 * Slab documents
 
 ::: 
@@ -206,3 +216,51 @@ We are adding support for `.docx` and `.pptx` files soon.
 Please [reach out](mailto:vikram@runllm.com) if you need access to the Sharepoint connector.
 
 :::
+
+### Amazon CloudWatch
+
+Ingest logs, metrics, and alarms from your CloudWatch environment to help diagnose AWS infrastructure issues.
+
+### Amazon S3
+
+Connect to your S3 buckets to ingest stored files, supporting the same formats as direct file uploads.
+
+### Datadog
+
+Pull in monitors, dashboards, and log data from Datadog to provide context for alert triage and incident response.
+
+### Google Cloud Logging
+
+Ingest log entries from Google Cloud Logging to help analyze and troubleshoot GCP infrastructure issues.
+
+### Google Docs
+
+Crawl documents from your Google Docs workspace, including runbooks, process docs, and knowledge base articles.
+
+### Grafana
+
+Ingest dashboards and alert configurations from your Grafana instance to provide observability context during incidents.
+
+### Linear
+
+Sync issues and projects from Linear to provide context on ongoing engineering work and known bugs.
+
+### New Relic
+
+Pull in alerts, dashboards, and performance data from New Relic to assist with monitoring and incident analysis.
+
+### Opsgenie
+
+Ingest alerts and on-call schedules from Opsgenie to streamline incident routing and triage.
+
+### PagerDuty
+
+Sync incidents, services, and on-call schedules from PagerDuty to provide context during incident response.
+
+### SQL
+
+Connect to your SQL database to ingest table schemas and query results for structured data lookups.
+
+### Splunk
+
+Ingest saved searches, dashboards, and log data from Splunk to assist with log analysis and troubleshooting.

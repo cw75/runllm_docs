@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'RunLLM Documentation',
-  tagline: 'AI-powered technical support that actually works',
+  tagline: 'The AI SRE that plays offense',
   favicon: 'img/runllm.png',
 
   // Set the production url of your site here
