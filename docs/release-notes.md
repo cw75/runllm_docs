@@ -6,6 +6,17 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Feb-14-2026
+
+### Enhancements
+
+- Enhanced follow-ups in the alert triage agents (only available for Teams for now).
+- Enhanced functionality of the alert triage agent (only available for Teams for now).
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Feb-10-2026
 
 ### New Features
