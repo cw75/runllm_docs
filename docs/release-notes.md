@@ -6,6 +6,12 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Feb-15-2026
+
+### Bug Fixes
+
+- Fixed an issue where agents may not be able to send messages in Microsoft Teams
+
 ## Feb-14-2026
 
 ### Enhancements
