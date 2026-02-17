@@ -6,13 +6,28 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
-## Feb-15-2026
+## Feb-17-2026
+
+### Enhancements
+
+- Added support for Buildkite, Datadog, AppDynamics, Dynatrace, Honeycomb, Splunk
+
+### Enhancements
+
+- Enhanced follow-ups in the alert triage agents for Slack deployments.
+- Enhanced functionality of the alert triage agent for Slack deployments.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
+## Feb-14-2026
 
 ### Bug Fixes
 
 - Fixed an issue where agents may not be able to send messages in Microsoft Teams
 
-## Feb-14-2026
+## Feb-13-2026
 
 ### Enhancements
 
