@@ -6,6 +6,21 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Feb-19-2026
+
+### New Features
+
+- Added thread dump tool to alert triage agent.
+
+### Bug Fixes
+
+- Fixed runbook access control to properly enforce pipeline filters when listing by pipelines.
+- Resolved security vulnerabilities.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Feb-17-2026
 
 ### Enhancements
