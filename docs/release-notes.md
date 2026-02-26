@@ -6,6 +6,12 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Feb-26-2026
+
+### Enhancements
+
+- Improved GitHub tool to be able to checkout a specific commit or branch.
+
 ## Feb-19-2026
 
 ### New Features
