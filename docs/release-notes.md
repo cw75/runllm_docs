@@ -6,6 +6,21 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Mar-04-2026
+
+### Enhancements
+
+- Investigation Sidebar — The investigation sidebar now includes a "Tools Used" section, giving better visibility into what tools were invoked during an investigation.
+
+### Bug Fixes
+
+- Fixed a scroll bug in the LLM configuration form.
+- Fixed a UI bug affecting alert rate display.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Mar-03-2026
 
 ### New Features
