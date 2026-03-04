@@ -6,6 +6,30 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Mar-03-2026
+
+### New Features
+
+- Focus Area Agent: Introduced the v2 focus area agent, enabling more targeted investigation workflows.
+- Triage Investigation Names: V2 Triage investigations now display user-friendly names in the UI.
+- Attachments in V2 Triage: Added support for attachments in V2 Triage agents on Slack and Teams.
+- Attachments in Technical Q&A: Added support for attachments in Technical Q&A on Teams.
+
+### Enhancements
+
+- Gemini Model Upgrade: Upgraded Gemini from 3.0 to 3.1 for improved response quality.
+- Security Dependency Updates: Updated dependencies to address known security vulnerabilities.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
+## Mar-02-2026
+
+### New Features
+
+- Added a footer to V2 Triage messages on Slack and Teams, and to Technical Q&A on Teams.
+
 ## Feb-26-2026
 
 ### Enhancements
