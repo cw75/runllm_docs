@@ -6,6 +6,19 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Mar-16-2026
+
+### Enhancements
+
+- Improved formatting and readability of Microsoft Teams messages.
+- Improved layout and usability of the RCA Agent Investigation Table.
+- Performance improvements for predictive alerting workflows.
+- JIRA integration now fetches all available fields for issues.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Mar-04-2026
 
 ### Enhancements
