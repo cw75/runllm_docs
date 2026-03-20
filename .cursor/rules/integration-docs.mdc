@@ -1,0 +1,115 @@
+---
+description: Generate or improve documentation pages for RunLLM integration cards (data sources and SRE tools)
+globs: docs/data-sources/**
+alwaysApply: false
+---
+
+# Integration Documentation Generator
+
+When the user asks to write, flesh out, or improve documentation for a RunLLM integration, follow this guide.
+
+## Two types of integrations
+
+RunLLM has two integration categories. Identify which type you're documenting:
+
+| Type | What it does | UI form configs | Backend implementation |
+|------|-------------|-----------------|----------------------|
+| **Data source** | Ingests data into the knowledge base | `~/Documents/RunLLM/src/ui-v2/src/forms/configs/datasources/<name>.ts` | `~/Documents/RunLLM/src/shared/shared/data_loaders/<name>.py` + `config.py` |
+| **SRE tool** | Agent uses it during investigations | `~/Documents/RunLLM/src/ui-v2/src/forms/configs/tools/<name>.ts` | `~/Documents/RunLLM/src/shared/shared/tools/core/<name>_tool.py` |
+
+## Step 1: Read the source of truth
+
+Before writing any doc, read these files from `~/Documents/RunLLM/`:
+
+1. **UI form config** — this is the primary source. It contains every field the user sees: name, label, type, required/optional, placeholder, description, and validation (zod schema). Use this to build the parameter list.
+2. **Backend implementation** — skim the loader or tool class for capabilities, auth flow, and any nuances worth documenting (pagination, recursive traversal, rate limits, etc.).
+3. **Config class** in `src/shared/shared/data_loaders/config.py` — for data sources, check the Pydantic model fields and validators for additional constraints.
+
+## Step 2: Write the documentation
+
+### Heading
+
+Use an `###` heading matching the integration's display name (e.g., `### Datadog`, `### AWS CloudWatch`). This goes inside `docs/data-sources/index.md` under the appropriate section.
+
+### Structure for each integration
+
+Follow this template, adapting sections based on what's relevant:
+
+```markdown
+### <Integration Name>
+
+<1-2 sentence overview of what this integration does and why it's useful.>
+
+**Required parameters**
+* *<Parameter label>*: <Description of what the user should enter. Pull from the form config's `description` or `placeholder` fields. Include format hints and examples.>
+
+**Optional parameters**
+* *<Parameter label>*: <Description. Note defaults when available.>
+```
+
+Additional sections to include when applicable:
+
+- **Authentication / OAuth flow**: If the integration uses OAuth (check for `auth_resp_url`, `oAuth` in the form config, or an entry in `src/ui-v2/src/oauth_apps/`), describe the redirect-and-install flow: "Once you hit Save, you will be redirected to..." pattern.
+- **API key setup**: If the integration uses API keys (check for `SECRETFIELD` type in the form config), explain where the user creates the key and what permissions it needs.
+- **Tips / admonitions**: Use Docusaurus `:::tip` or `:::info` blocks for important setup notes (e.g., "Add the RunLLM app to the right channels").
+
+### Style rules
+
+- Use bold (`**`) for parameter group headings (Required parameters, Optional parameters).
+- Use italic (`*`) for individual parameter names within lists.
+- Keep descriptions concise and user-facing — no implementation details.
+- Focus on what the user needs to *do*, not how the code works.
+- Match the voice of existing well-documented integrations (Slack, GitHub Issues, Zendesk) in `docs/data-sources/index.md`.
+- Always include concrete examples for fields that take structured input (URLs, IDs, domain names).
+
+### SRE tool integrations
+
+For SRE tools, also note:
+- What the agent can *do* with this tool (query monitors, fetch logs, read dashboards, etc.) — derive this from the tool implementation's methods.
+- The "Rules / Instructions" field is optional free-form text that guides agent behavior. Mention it as an optional parameter.
+
+## Step 3: Placement
+
+- Data sources go in `docs/data-sources/index.md`, in the existing list order.
+- If the user asks to create a standalone page for an integration, place it at `docs/data-sources/<name>.md` and add it to the sidebar.
+
+## Example: well-documented integration (reference)
+
+Here's the pattern from the existing Zendesk documentation — match this level of detail:
+
+```markdown
+### Zendesk tickets
+
+To ingest Zendesk tickets as a data source, you will need to set:
+
+* *Zendesk subdomain name*: The name of your Zendesk organization. This will typically be the URL prefix that you see in Zendesk links (e.g., runllm.zendesk.com).
+* *Ticket history*: The length (in days) of the ticket history that should be ingested.
+
+Once you hit `Save`, you will be redirected to the Zendesk app installation page. Select the right workspace and install the RunLLM app; this requires admin permissions.
+```
+
+## Example: fleshing out a stub
+
+Given this stub in the current docs:
+
+```markdown
+### Datadog
+
+Pull in monitors, dashboards, and log data from Datadog to provide context for alert triage and incident response.
+```
+
+After reading `~/Documents/RunLLM/src/ui-v2/src/forms/configs/tools/datadog.ts`, produce:
+
+```markdown
+### Datadog
+
+Connect your Datadog account to give RunLLM's SRE agent access to monitors, dashboards, and log data for alert triage and incident response.
+
+**Required parameters**
+* *Base URL*: Your Datadog API base URL (e.g., `https://api.datadoghq.com`). Use the URL that matches your Datadog site region.
+* *API Key*: A Datadog API key with read access. You can create one under Organization Settings > API Keys in your Datadog dashboard.
+* *Application Key*: A Datadog application key for read access to your Datadog data. Create one under Organization Settings > Application Keys.
+
+**Optional parameters**
+* *Rules / Instructions*: Free-form instructions that guide the agent on how to use this integration (e.g., "Focus on production monitors only" or "Ignore staging dashboards").
+```

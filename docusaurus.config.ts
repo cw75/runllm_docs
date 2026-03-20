@@ -128,6 +128,10 @@ const config: Config = {
       darkTheme: prismThemes.dracula,
     },
   } satisfies Preset.ThemeConfig,
+  clientModules: [
+    require.resolve('./src/clientModules/scrollSpy.js'),
+  ],
+
   scripts: [
     {
       id: "runllm-widget-script",

@@ -1,0 +1,14 @@
+---
+hide_title: true
+sidebar_label: "File uploads"
+---
+
+### File uploads
+
+Upload individual files directly to RunLLM from your local filesystem or by drag-and-drop. The following formats are supported: `.csv`, `.json`, `.md`, `.pdf`, `.txt`, `.xlsx`, `.xml`, `.yaml`, `.yml`.
+
+:::info[More file formats coming soon]
+
+Support for `.docx` and `.pptx` is on the way.
+
+:::

@@ -17,6 +17,30 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
+/* Sidebar hover and active highlighting */
+.menu__link:hover {
+  background-color: rgba(10, 64, 255, 0.07);
+  color: var(--ifm-color-primary);
+}
+
+.menu__link--active,
+.menu__link--active:hover,
+.menu__link.scroll-spy-active,
+.menu__link.scroll-spy-active:hover {
+  background-color: rgba(10, 64, 255, 0.12);
+  color: var(--ifm-color-primary);
+}
+
+/* Multi-column layout for integration index lists */
+details > ul {
+  columns: 3;
+  column-gap: 1.5rem;
+}
+
+details > ul > li {
+  break-inside: avoid;
+}
+
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
   --ifm-color-primary: #0a40ff;
