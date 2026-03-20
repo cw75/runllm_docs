@@ -71,7 +71,16 @@ const sidebars: SidebarsConfig = {
         },
       ],
     },
-    { type: 'doc', id: 'deployments/index', label: 'Deployment Channels' },
+    {
+      type: 'category',
+      label: 'Deploy Your Agent',
+      collapsible: true,
+      collapsed: false,
+      items: [
+        { type: 'doc', id: 'deployments/slack', label: 'Slack' },
+        { type: 'doc', id: 'deployments/teams', label: 'Microsoft Teams' },
+      ],
+    },
     { type: 'doc', id: 'release-notes', label: 'Release Notes' },
   ],
 };
