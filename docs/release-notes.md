@@ -6,6 +6,23 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Mar-19-2026
+
+### New Features
+
+- Buildkite integration — Connect your Buildkite pipelines for CI/CD visibility directly within RunLLM.
+- Hypothesis-driven investigations in Slack — The triage agent now systematically generates and tests hypotheses to root-cause issues faster.
+- QA mode for Slack triage agent — Test and validate triage agent behavior before deploying changes to production.
+- External tool settings modal — Configure external tool integrations from a dedicated settings UI.
+
+### Enhancements
+
+- Customizable Slack deployment footer — Add custom hint text to the SRE footer in Slack and Teams for more actionable guidance.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Mar-16-2026
 
 ### Enhancements
