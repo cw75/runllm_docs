@@ -75,7 +75,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Deploy Your Agent',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       items: [
         { type: 'doc', id: 'deployments/slack', label: 'Slack' },
         { type: 'doc', id: 'deployments/teams', label: 'Microsoft Teams' },
