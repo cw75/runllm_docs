@@ -12,7 +12,7 @@ Once you add a data source, you can track its ingestion progress from the RunLLM
 
 RunLLM supports the following integrations:
 
-<details>
+<details open>
 <summary><strong>Knowledge</strong></summary>
 
 * [Confluence documents](./knowledge/confluence)
@@ -39,7 +39,7 @@ RunLLM supports the following integrations:
 
 </details>
 
-<details>
+<details open>
 <summary><strong>SRE Tools</strong></summary>
 
 * [AppDynamics](./sre-tools/appdynamics)
