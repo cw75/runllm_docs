@@ -6,6 +6,20 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Mar-24-2026
+
+### Enhancements
+
+- Streamlined UI with product clean-up improvements for a more organized workspace.
+
+### Bug Fixes
+
+- Resolved an issue with truncated URLs in Microsoft Teams — we now properly fetch the full, untruncated URL.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Mar-19-2026
 
 ### New Features
