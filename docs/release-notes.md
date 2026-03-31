@@ -6,6 +6,18 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Mar-30-2026
+### New Features
+- Focus area digests: Support for scheduled digest jobs tied to focus areas so teams can get summarized updates on what they care about.
+- Agent scouting: Generic subagent “scout” communication improves how agents explore and share context during complex tasks.
+
+### Enhancements
+- Slack: Conversations can show when an investigation has started, so channels have clearer status at a glance.
+- Datadog: The Datadog integration card now validates input more strictly, reducing misconfiguration and confusing errors.
+
+### Bug Fixes
+- Jira: Fixed an issue where JQL was not applied correctly when working across all projects (no project-specific JQL).
+
 ## Mar-24-2026
 
 ### Enhancements
