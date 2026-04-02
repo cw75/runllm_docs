@@ -6,6 +6,19 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Apr-02-2026
+
+### New Features
+
+- Datadog via MCP — External tools can use MCP-backed Datadog configuration.
+- Pipeline-aware navigation — Pipeline selector and context across the app, refreshed sidebar, header, breadcrumbs, and command menu.
+
+### Enhancements
+
+- Buildkite external tools — Connectivity validation reduces misconfigured Buildkite setups.
+- Pipeline deletion — Delete-pipeline APIs and cleanup cover related alerts, investigations, runbooks, chats, and linked data more thoroughly.
+- Zendesk — Improved matching between Zendesk tickets and chat sessions in the embedded chat experience.
+
 ## Mar-30-2026
 ### New Features
 - Focus area digests: Support for scheduled digest jobs tied to focus areas so teams can get summarized updates on what they care about.
