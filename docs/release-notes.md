@@ -6,6 +6,63 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Apr-08-2026
+
+### New Features
+
+- Mute predictive alerts from Slack: Users can now mute alerts directly from Slack messages, with feedback automatically classified to improve future alert accuracy.
+- New overview page: A redesigned overview page provides a clearer snapshot of your environment at a glance.
+- Hypothesis flow visualization: Investigations now display hypothesis flows visually, making it easier to follow root cause reasoning.
+- Data source status & validation: Data source health status is now visible in the UI, with validation enforced to ensure configuration correctness.
+- Status management data model: New foundational data model for managing entity statuses.
+- Enhanced Jira integration: Additional tool capabilities and API key authentication support.
+
+### Enhancements
+
+- Simplified organization page: The organization settings page has been modernized and streamlined.
+- Better RCA summary readability: Improved spacing and text sizing on root cause analysis summaries.
+- Smarter Slack notifications: Skipped-review alerts are now suppressed when a review is already approved.
+- Multi-cloud predictive alerting: Predictive analysis workflows are no longer GCP-specific and now load configuration from the database.
+- Improved mute classification: Refined team-scope prompts and updated classified feedback model.
+- Updated Instant Learning approval flow: Refined approval workflow for Instant Learning submissions.
+- GitHub security alerts: Surface GitHub security alerts within the platform.
+
+### Bug Fixes
+
+- Fixed table height, scroll, and layout issues across multiple pages.
+- Fixed several navigation and routing bugs.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
+## Apr-06-2026
+
+### New Features
+
+- SQL database tool: New tool for querying connected SQL data sources directly.
+- Jira Epic access: Jira knowledge functionality now supports accessing Epics.
+- Slack message tracking in UI: View Slack messages associated with investigations directly from the UI.
+- Real-time RCA streaming: Root cause analysis results now stream in real time for faster visibility.
+- Improved focus area alert groups: Cleaner, redesigned display for alert groups within focus areas.
+
+### Enhancements
+
+- Cleaner team-based URLs: Navigation now uses cleaner, team-scoped URL paths.
+- Upvotes & deployments on incidents page: Upvote counts and deployment markers are now visible again on the incidents list.
+- Improved mute classification accuracy: Persisted mute classification gate outcomes on investigation records for better tracking.
+- Restored agent search dialog: The agent search dialog is available again.
+
+### Bug Fixes
+
+- Fixed timeline view display issues.
+- Fixed Zendesk token refresh failures.
+- Improved reliability of post-merge Slack notifications with automatic retry.
+
+### Misc
+
+- Bug fixes and performance improvements.
+
 ## Apr-02-2026
 
 ### New Features
