@@ -10,6 +10,7 @@ For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vi
 
 ### New Features
 - Prediction status management — You can manage investigation and predictive-alert status in a dedicated UI, with status kept aligned as alerting workflows and the triage agent advance.
+- Restrict sign-in and sign-up to users from approved organizations.
 
 ### Bug Fixes
 - Chat session loading — Chat sessions load normally again instead of taking an unusually long time to open.
