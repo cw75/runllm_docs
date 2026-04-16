@@ -6,7 +6,7 @@ sidebar_position: 3
 
 RunLLM can learn from a wide variety of data sources, including your documentation, customer conversations, and codebases. Each data connector is backed by a custom-built data pipeline that reads, classifies, and annotates the information as its ingested into your assistant's knowledge base.
 
-Configuring data sources is easy. Navigate to your the config tab of your assistant page, click `Add New` next to Data, and select the data source you would like to add. Fill out the form on the next page, give RunLLM any necessary permissions, and you're done!
+Configuring data sources is easy. Navigate to the config tab of your assistant page, click `Add New` next to Data, and select the data source you would like to add. Fill out the form on the next page, give RunLLM any necessary permissions, and you're done!
 
 Once you add a data source, you can track its ingestion progress from the RunLLM dashboard. When you register the source, you should see a new entry under the data table on the config tab. Clicking on the entry will show you how much data RunLLM's ingested and what work is left.
 
@@ -47,6 +47,7 @@ RunLLM supports the following integrations:
 * [AWS S3](./sre-tools/aws-s3)
 * [Buildkite](./sre-tools/buildkite)
 * [Chronosphere](./sre-tools/chronosphere)
+* [CircleCI](./sre-tools/circleci)
 * [Datadog](./sre-tools/datadog)
 * [Dynatrace](./sre-tools/dynatrace)
 * [GCP Logging](./sre-tools/gcp-logging)
@@ -63,6 +64,7 @@ RunLLM supports the following integrations:
 * [RunLLM Scout](./sre-tools/runllm-scout)
 * [Sentry](./sre-tools/sentry)
 * [Splunk](./sre-tools/splunk)
+* [SQL Database](./sre-tools/sql)
 
 </details>
 
@@ -80,7 +82,7 @@ If you find that something you'd like to see is missing, please don't hesitate t
 There are a handful of parameters that are shared across every data source:
 1. **Name**: Every data source requires a name. This should hopefully be self-explanatory.
 2. **Update schedule**: By default, every data source will be ingested monthly. You can set up update schedule under the advanced configuration for each data source. A daily update schedule will update every midnight, a weekly schedule on Sunday at midnight, and a monthly schedule on the 1st at midnight. If you would like to specify a Cron string, you can use a `Custom` schedule.
-3. **Data source group**: *By default, this should be left blank.* This field can be used if there are priorities amongst different categories of data (e.g., prioritize documentation over Slack messages). **Please [contact our team](mailto:vikram@runllm.com) if you'd like to set this up.
+3. **Data source group**: *By default, this should be left blank.* This field can be used if there are priorities amongst different categories of data (e.g., prioritize documentation over Slack messages). **Please [contact our team](mailto:vikram@runllm.com) if you'd like to set this up.**
 
 :::tip[Updating data on demand]
 
