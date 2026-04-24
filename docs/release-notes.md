@@ -6,6 +6,25 @@ sidebar_position: 13
 
 For release notes prior to Feb 10th, 2026, contact [vikram@runllm.com](mailto:vikram@runllm.com).
 
+## Apr-24-2026
+
+### New features
+- Organization usage page: New org usage experience with a usage summary page so teams can see how the product is being used.
+- Unified data sources: Single flow for creating and viewing data sources instead of split experiences.
+- Predictions: Added support for providing feedbacks and followups for prediction RCAs.
+
+### Enhancements
+- Integrations: Integration register page uses a tighter card layout for quicker scanning.
+- Predictions & Slack: Richer RCA context on predictions and clearer Slack message formatting.
+- UI polish: Design updates including guardrails for buttons and related components.
+
+### Bug fixes
+- Dark mode: Icon colors corrected in dark mode.
+- Data sources: Follow-up fixes for the unified data source view and data source pages.
+- Chat UI: Font fix for the “see conversation” affordance.
+- Security updates.
+
+
 ## Apr-14-2026
 
 ### New Features
