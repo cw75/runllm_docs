@@ -6,6 +6,18 @@ const sidebars: SidebarsConfig = {
     { type: 'doc', id: 'instant-learning', label: 'Instant Learning' },
     {
       type: 'category',
+      label: 'SDK',
+      link: { type: 'doc', id: 'sdk/index' },
+      collapsible: true,
+      collapsed: true,
+      items: [
+        { type: 'doc', id: 'sdk/concepts', label: 'Core concepts' },
+        { type: 'doc', id: 'sdk/agent', label: 'Agent actions' },
+        { type: 'doc', id: 'sdk/reference', label: 'Types reference' },
+      ],
+    },
+    {
+      type: 'category',
       label: 'Data Sources',
       link: { type: 'doc', id: 'data-sources/index' },
       collapsible: true,
